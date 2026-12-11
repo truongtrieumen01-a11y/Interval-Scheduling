@@ -1,0 +1,11 @@
+Edge Cases Tested Automatically in `scheduler.exe --min-tests`:
+1. Empty input (n = 0):
+   - Expected: Unweighted Greedy count = 0, Weighted DP = 0, Brute-Force = 0.
+2. Single interval (n = 1, [5, 12), weight = 42):
+   - Expected: Unweighted Greedy count = 1, Weighted DP = 42, Brute-Force = 42.
+3. All-duplicate intervals (10 copies of [3, 9), weight = 15):
+   - Expected: Only 1 interval can be selected; Unweighted count = 1, Weighted DP = 15, Brute-Force = 15.
+4. Nested adversarial intervals (n = 18, concentric intervals [i, 2n-i) with alternating weights):
+   - Expected: Weighted DP O(n log n) matches Brute-Force exact optimum.
+5. Large-scale input benchmark (n = 2000, 5000, 10000):
+   - Expected: O(n log n) DP scales near-linearly and stays much faster than O(n^2) DP while producing identical total weight.

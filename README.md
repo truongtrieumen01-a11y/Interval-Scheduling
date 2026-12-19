@@ -34,10 +34,8 @@ Interval Scheduling/
 |-- scripts/
 |   +-- verify_all.ps1               # Script biên dịch và chạy toàn bộ bộ test Tuần 1
 +-- report/
-    |-- proof_and_complexity.md      # Chứng minh Greedy (Exchange Argument) & Phân tích độ phức tạp
-    |-- research_notes.md            # Đọc & phân tích CLRS 16.1, TAOCP và bài báo Erlebach & Spieksma (2003)
-    |-- application_plan.md          # Thiết kế mô hình hóa bài toán thực tế (100+ bản ghi) cho Tuần 2
-    +-- self_explanation_week1.md    # Bản nháp Self-Explanation cho các phần hoàn thành ở Tuần 1
+    |-- week1_report.md              # Báo cáo tiến độ Tuần 1 (bản tổng hợp duy nhất)
+    +-- figures/                     # Biểu đồ Gap Study & Runtime Scaling Tuần 2 (SVG & PNG)
 ```
 
 ---
@@ -68,7 +66,17 @@ g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/
 # 4. Sinh thử nghiệm dữ liệu Gap Study (kèm seed) ra CSV
 .\build\scheduler.exe --generate-sample-csv data/week1_gap_prototype.csv 42
 
-# 5. Giải một file CSV bất kỳ (định dạng: id,start,finish,weight)
+# 5. Chạy full Gap Study Tuần 2 (n=50..500, 3 regimes, 100 trials/điểm = 3000 mẫu)
+.\build\scheduler.exe --gap-study 100 20261219 data/gap_study_raw.csv data/gap_study_summary.csv
+
+# 6. Chạy đo đạc hiệu năng O(n log n) vs O(n^2) (n=500..20000)
+.\build\scheduler.exe --scaling data/complexity_scaling.csv 20261219
+
+# 7. Vẽ biểu đồ Gap Study & Complexity Scaling (SVG & PNG)
+python scripts/plot_gap_study.py
+powershell -ExecutionPolicy Bypass -File scripts/render_charts_png.ps1
+
+# 8. Giải một file CSV bất kỳ (định dạng: id,start,finish,weight)
 .\build\scheduler.exe --solve tests/hand_traceable.csv
 ```
 

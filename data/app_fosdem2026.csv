@@ -1,0 +1,554 @@
+id,start,finish,duration_min,num_speakers,room,track,title
+8376,570,590,20,2,Janson,Main Track,Welcome to FOSDEM 2026
+9746,630,635,5,2,H.2214,RISC-V,Welcome to the FOSDEM 2026 RISC-V DevRoom
+9777,630,635,5,7,K.4.201,Modern Email,Introduction to the Modern Email DevRoom
+9795,630,635,5,3,UD6.215,GCC (GNU Toolchain),Welcome to the GCC (GNU Toolchain) devroom
+9805,630,635,5,1,UB2.147,Robotics and Simulation,Welcome to the Robotics and Simulation devroom
+9808,630,635,5,2,UD2.120 (Chavanne),AI Plumbers,Welcome to the AI Plumbers Devroom
+10010,630,635,5,1,H.1301 (Cornil),Geospatial,Geospatial devroom welcome
+9796,630,645,15,6,UB5.230,Legal & Policy,Welcome to the Legal & Policy Issues DevRoom
+9998,635,645,10,3,H.1309 (Van Rijn),Browser and web platform,Kick off browser and web platform devroom
+7886,600,650,50,1,Janson,Main Track,"FOSS in times of war, scarcity and (adversarial) AI"
+8381,630,650,20,1,K.4.601,Open Media devroom,Upstreaming Progress: Video Capture and Camera Support for Recent Rockchip SoCs
+9632,630,650,20,1,H.1302 (Depage),Network,The Fast and the Spurious: Congestion Control Experimentation in Firefox's QUIC stack
+9739,630,650,20,1,UA2.118 (Henriot),Containers,Java Memory Management in Containers
+7022,630,655,25,1,K.1.105 (La Fontaine),Main Track (K-building),Wayland compositors for fun and profit
+8498,630,655,25,1,UB5.132,Security,Please sign your artefacts. WITH WHAT?
+8654,630,655,25,1,K.3.201,Package Management,A phishy case study
+9259,630,655,25,1,AW1.126,Energy,Open Source in Public Utilities - Collaboration with DIY Communities for Better Energy Services
+9371,630,655,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,Digital Public Infrastructure for the World
+9516,630,655,25,1,K.3.401,Collaboration and content management,CryptPad updates: latest in private real-time collaboration
+8429,635,655,20,1,UD2.120 (Chavanne),AI Plumbers,Multimodal support in llama.cpp - Achievements and Future Directions
+8447,630,660,30,2,H.1308 (Rolin),eBPF,eBPF Hookpoint Gotchas: Why Your Program Fires (or Fails) in Unexpected Ways
+8942,630,660,30,1,H.2213,Virtualization and Cloud Infrastructure,VM Integration in systemd
+8987,630,660,30,3,UB4.132,FOSS on Mobile,"""State of FOSS on mobile"""
+9446,630,660,30,1,UD2.218A,Funding the FOSS Ecosystem,The Buyout: How the Open Source Community liberated its own platform
+9623,630,660,30,1,UB4.136,Software Defined Storage,Storage aspects consumed by OpenCloud
+8328,635,660,25,1,UD6.215,GCC (GNU Toolchain),RISC-V Extension Porting without the boring part
+8981,635,660,25,1,UB2.147,Robotics and Simulation,"""Turning a cheap commercial vacuum cleaner into a useful Open Source mapping tool"""
+9737,635,660,25,1,K.4.201,Modern Email,"Webmail, the new generation"
+9229,650,660,10,3,UA2.118 (Henriot),Containers,Introducing the Kubernetes Checkpoint Restore Working Group
+8967,635,670,35,1,H.1301 (Cornil),Geospatial,GIS are in the plugins
+9292,640,670,30,1,H.2215 (Ferrer),Social Web,Democratise the Fediverse
+9015,650,670,20,1,K.4.601,Open Media devroom,Latency reduction in Video streaming with Linux’s camera and encoder APIs
+8709,640,675,35,1,H.2214,RISC-V,RISC-V Vector optimisations in FFmpeg
+9142,645,675,30,1,H.1309 (Van Rijn),Browser and web platform,"Improving the experience of developing for the web, one feature at a time"
+8735,655,675,20,1,H.1302 (Depage),Network,Building QUIC Multipath
+9761,630,680,50,4,UB2.252A (Lameere),Databases,"PostgreSQL and MySQL, Two Databases, Three Perspectives"
+9120,660,680,20,1,UD2.120 (Chavanne),AI Plumbers,API Remoting for llama.cpp: Near-Native GPU Speed in macOS Containers
+9600,660,680,20,1,UA2.118 (Henriot),Containers,Reducing container images size with eBPF & Podman
+7807,660,685,25,1,K.3.201,Package Management,Current state of attestations in programming language ecosystems
+7872,660,685,25,3,UB5.132,Security,Demystifying Post-Quantum Cryptography: The Hybrid Approach
+8849,660,685,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,The Public Product Organization as a Vehicle for International Collaboration & Stewardship for DPI
+9412,660,685,25,1,AW1.126,Energy,Uniform way to describe and model multi-commodity energy systems with ESDL and its open-source simulation and modelling software
+9615,660,685,25,1,K.3.401,Collaboration and content management,"Politics in collaboration? I don't care, give me features!"
+8450,645,690,45,1,UB5.230,Legal & Policy,An Introduction to Law and Free Software
+8189,660,690,30,2,H.2213,Virtualization and Cloud Infrastructure,Full disk encryption for Confidential Computing guests
+8200,660,690,30,1,K.4.201,Modern Email,"OpenCloud Groupware, a new JMAP client"
+8300,660,690,30,1,UB4.132,FOSS on Mobile,"Open Source RISC-V AOSP Porting: Progress, Challenges, and Upstream Work"
+9336,660,690,30,2,H.1308 (Rolin),eBPF,Lessons from scaling BPF to detect RDMA Device Drivers Bugs in real time
+8687,665,690,25,1,UD6.215,GCC (GNU Toolchain),Overview of a DWARF-6 change: Locations on the stack
+9072,665,690,25,2,UB2.147,Robotics and Simulation,Calibrate good times! The tools and methods to get top-quality robot data.
+8879,670,690,20,1,K.4.601,Open Media devroom,WebRTC support in WebKitGTK and WPEWebKit with GStreamer: Current status and plans
+8220,675,690,15,2,H.1309 (Van Rijn),Browser and web platform,Outside the beaten path of CSS
+7404,665,695,30,2,UB4.136,Software Defined Storage,Ceph: State of the Cephalopod
+8319,665,695,30,1,K.3.601,FPGA and VLSI,ElemRV - Open-Source RISC-V Microcontroller
+7597,670,700,30,2,UD2.218A,Funding the FOSS Ecosystem,Procurement Is the Biggest Form of Fundraising for FLOSS
+9254,670,700,30,1,H.2215 (Ferrer),Social Web,Tending the Herd: Community at Mastodon
+8814,680,700,20,2,H.1302 (Depage),Network,Modern Network Protocols — What’s Next for Firefox and the Web?
+8706,685,705,20,2,UD2.120 (Chavanne),AI Plumbers,tract - an efficient rust neural network inference engine
+8221,690,705,15,1,AW1.126,Energy,Akkudoktor-EOS - Build optimized energy management plans for your home automation
+8561,690,705,15,1,UD6.215,GCC (GNU Toolchain),An evaluator and a web playground for DWARF-6 expressions
+7207,660,710,50,1,Janson,Main Track,Evolving Git for the next decade
+7728,660,710,50,1,K.1.105 (La Fontaine),Main Track (K-building),KDE at 30: Still looking ahead
+8784,675,710,35,2,H.1301 (Cornil),Geospatial,State of the MapLibre Tile Format
+9709,680,710,30,1,UA2.118 (Henriot),Containers,Enabling Runtime Innovations with Containerd Extensibility
+9758,685,710,25,2,UB2.252A (Lameere),Databases,"""Drop-in Replacement"": Defining Compatibility for Postgres and MySQL Derivatives"
+7730,690,710,20,1,K.3.401,Collaboration and content management,Cloudillo — Beyond Self-Hosting: Building a New Generation of Collaborative Applications
+7819,660,715,55,1,H.3242,BOF/Unconference,"Free/Libre Web Design workflows: static sites, no-code tools and WordPress headless"
+8061,660,715,55,1,H.3244,BOF/Unconference,Bevy Engine BOF - Demo and chat
+9957,660,715,55,2,K.4.401,BOF/Unconference,OpenEmbedded / Yocto BoF
+9961,660,715,55,3,UD2.119,BOF/Unconference,BOF: Linux & Open Source Software for safety applications in Railways
+10006,660,715,55,1,UA4.222,BOF/Unconference,Ariel OS: Embedded Rust operating system — Meetup
+8991,680,715,35,1,H.2214,RISC-V,"RISC-V had 40 years of history to learn from: What it gets right, and what it gets hilariously wrong"
+8468,690,715,25,1,K.3.201,Package Management,Name resolution in package management systems - A reproducibility perspective
+9261,690,715,25,1,UB5.132,Security,Streamlining Signed Artifacts in Container Ecosystems
+7893,695,715,20,1,K.4.601,Open Media devroom,Innovations with YAML/CABAC in H.264/AVC software decoding
+8126,630,720,90,1,UD6.203,Junior,Creative Coding with Turtlestitch
+8928,630,720,90,2,UD6.205,Junior,Learn to Build Your Own Mobile App with MIT App Inventor
+7784,690,720,30,1,UB5.230,Legal & Policy,The Hidden Layer: Bringing Protocol Governance into Digital Policy
+7972,690,720,30,1,H.1309 (Van Rijn),Browser and web platform,Interop and MathML Core
+8761,690,720,30,1,UB4.132,FOSS on Mobile,Deep dive AOSP: Insights and statistics about the Android Open Source Project
+9411,690,720,30,2,H.2213,Virtualization and Cloud Infrastructure,rust-vmm evolution on ecosystem and monorepo
+9494,690,720,30,1,H.1308 (Rolin),eBPF,Optimizing eBPF loading with reachability analysis
+9657,690,720,30,1,K.4.201,Modern Email,Parula - New features on the new email app
+7535,695,720,25,1,UB2.147,Robotics and Simulation,Bridging robotics and systems programming: Why Copper-rs is a game changer
+9417,705,725,20,2,H.1302 (Depage),Network,Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+9043,710,725,15,1,AW1.126,Energy,"Community energy management with FlexMeasures, fully scriptable"
+8192,700,730,30,1,K.3.601,FPGA and VLSI,f8 - an architecture for small embedded systems
+8595,700,730,30,1,H.2215 (Ferrer),Social Web,Amplify Our Voices: Building Digital Sovereignty on the Fediverse
+9063,700,730,30,1,UB4.136,Software Defined Storage,Garage Object Storage: 2.0 update and best practices
+9366,710,730,20,3,UD2.120 (Chavanne),AI Plumbers,Beyond TinyML: Balance inference accuracy and latency on MCUs
+9741,710,730,20,1,UA2.118 (Henriot),Containers,Who’s reproducing the reproducible images?
+9332,725,730,5,1,UB2.147,Robotics and Simulation,Apptainer: Easy Containerization for Robotics
+9044,690,735,45,2,AW1.120,Building Europe’s Public Digital Infrastructure,Universal Software Maturity Indicators and Government OS Readiness
+8071,710,735,25,1,UD6.215,GCC (GNU Toolchain),Designing Fibers for systemd: Structured POSIX Avoidance in PID 1
+7845,715,735,20,1,UB2.252A (Lameere),Databases,Jack of all trades: query federation in modern OLAP databases
+9367,715,735,20,1,K.4.601,Open Media devroom,Bridging the gap between browser and backend media processing
+7522,720,735,15,1,K.4.201,Modern Email,A short story of supporting Microsoft Exchange in Thunderbird
+7955,730,735,5,1,UB2.147,Robotics and Simulation,Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+8423,710,740,30,3,UD2.218A,Funding the FOSS Ecosystem,Funding Europe’s Open Digital Infrastructure: A Detailed Case for an EU Sovereign Tech Fund
+8650,715,740,25,1,K.3.401,Collaboration and content management,"Taiga, Tenzu and the small story of sustainability in opensource"
+9184,735,740,5,1,UB2.147,Robotics and Simulation,"Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network"
+7712,720,745,25,1,K.1.105 (La Fontaine),Main Track (K-building),Linux on the Desktop – Why Digital Sovereignty Starts Here
+9020,720,745,25,1,K.3.201,Package Management,Package managers à la carte: A Formal Model of Dependency Resolution
+9237,720,745,25,1,UB5.132,Security,Sequoia git: Making Signed Commits Matter
+8939,730,745,15,1,AW1.126,Energy,Creating an Open Source Global Solar Forecast and Dashboard
+9299,740,745,5,1,UB2.147,Robotics and Simulation,Benchmarking platform for robot localization systems
+8630,715,750,35,1,H.1301 (Cornil),Geospatial,Boost.Geometry: A C++ library for geometric computations
+8146,720,750,30,1,H.1309 (Van Rijn),Browser and web platform,State of WebViews - Can we fix things?
+8444,720,750,30,1,H.1308 (Rolin),eBPF,Performance and reliability pitfalls of eBPF
+9368,720,750,30,1,UB4.132,FOSS on Mobile,Why Android Builds Are So Slow — And What We Can Do About It
+9496,720,750,30,1,UB5.230,Legal & Policy,From Policy To Practice; Open Source in The Dutch Government
+9556,720,750,30,1,H.2213,Virtualization and Cloud Infrastructure,Introducing the MSHV accelerator in QEMU
+7327,730,750,20,1,H.1302 (Depage),Network,From HAR to OpenTelemetry Trace: Redefining Browser Observability
+9760,730,750,20,1,UA2.118 (Henriot),Containers,The Perfect Open Source Toolkit for Container Monitoring
+9730,735,750,15,1,K.4.201,Modern Email,Second Kontact - using KDE Kontact in enterprise
+9338,745,750,5,1,UB2.147,Robotics and Simulation,rosidlcpp: A Journey Through ROS2 Build Time Optimization
+8851,720,755,35,2,H.2214,RISC-V,State of the Arch: Fedora on RISC-V
+8633,735,755,20,4,UD2.120 (Chavanne),AI Plumbers,Bringing up bare metal ExecuTorch on RISC-V
+10064,740,755,15,1,UD6.215,GCC (GNU Toolchain),"COBOL XML PARSE: Why, What, and How?"
+9747,730,760,30,1,K.3.601,FPGA and VLSI,FPGAs in Finance: A Practical 101 as in 2026
+9479,740,760,20,1,UB2.252A (Lameere),Databases,Cracking Down the Code: What Really Happens When You Run a SELECT?
+9550,740,760,20,1,K.4.601,Open Media devroom,"Update on FFmpeg, VLC, related libraries and Kyber"
+8129,735,765,30,2,UB4.136,Software Defined Storage,Multi-Petabyte Data Distribution in Industry & Science with CernVM File System
+7768,720,770,50,2,Janson,Main Track,"Mercurial, 20 years and counting: how are we still alive and kicking?"
+9346,740,770,30,1,H.2215 (Ferrer),Social Web,Reaching out to the wider society: Why the open social web needs to matter to more people – and how we can achieve that goal
+8837,745,770,25,1,K.3.401,Collaboration and content management,OpenProject: A year Full of Updates
+9749,750,770,20,1,UA2.118 (Henriot),Containers,"Containerization, the future"
+9880,720,775,55,1,K.4.401,BOF/Unconference,Information on Open Internet Stack calls from European Commission
+9963,720,775,55,1,H.3244,BOF/Unconference,SURF Research Cloud is going OSS
+9982,720,775,55,3,UD2.119,BOF/Unconference,Safety-Critical Linux: Challenges across industries
+9990,720,775,55,1,H.3242,BOF/Unconference,Ternary computing BOF
+10054,720,775,55,1,UA4.222,BOF/Unconference,"Raw video, colour grading, video processing"
+6973,750,775,25,1,UB5.132,Security,An Endpoint Telemetry Blueprint for Security Teams
+7004,750,775,25,1,K.1.105 (La Fontaine),Main Track (K-building),The Great Migration
+8713,750,775,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,EU OS: learnings from 1 year advocating for a common Desktop Linux for the public sector
+8914,750,775,25,2,AW1.126,Energy,Scaling up open-source batteries: what's worth pursuing?
+9380,750,775,25,1,K.3.201,Package Management,"Trust Nothing, Trace Everything: Auditing Package Builds at Scale with OSS Rebuild"
+9599,755,775,20,2,H.1302 (Depage),Network,Suricata 8 - shaping the future of network detection and prevention
+8045,750,780,30,1,UB4.132,FOSS on Mobile,Reproducible Builds for Android Apps
+8358,750,780,30,1,H.1308 (Rolin),eBPF,OOMProf: profiling Go heap memory at OOM time
+8462,750,780,30,1,H.1309 (Van Rijn),Browser and web platform,Intro to WebTransport - the next WebSocket?!
+8800,750,780,30,1,UB5.230,Legal & Policy,Fork the Government：The Back and Forth Open Source Advocacy Road in Taiwan
+9246,750,780,30,1,H.2213,Virtualization and Cloud Infrastructure,Where should my VIRTIO device live?
+9743,750,780,30,2,K.4.201,Modern Email,Mail & Security - Lessons learned and interesting tools
+8526,755,780,25,1,UD6.215,GCC (GNU Toolchain),GNU Algol 68 on baremetal
+8384,760,780,20,2,UD2.120 (Chavanne),AI Plumbers,WebNN and WebLLM on RISC-V: Closing the AI Acceleration Gap with RVV and Tenstorrent
+9464,760,780,20,1,K.4.601,Open Media devroom,Decentralized Public Broadcast with Streamplace
+9345,770,780,10,1,H.2215 (Ferrer),Social Web,tags.pub - following hashtags globally
+9509,765,785,20,1,UB2.252A (Lameere),Databases,"Server, Storage Engine, Protocol, Client: Suspects of a MySQL Performance Mystery"
+8371,755,790,35,1,H.1301 (Cornil),Geospatial,Monitoring OpenStreetMap contribution topics with Podoma
+8926,770,790,20,1,UA2.118 (Henriot),Containers,Native OCI Container Support in systemd
+9273,780,790,10,1,H.2215 (Ferrer),Social Web,Increasing Long Term Stability of Relations Between Fediverse Identities using SSI
+9342,780,790,10,1,K.3.201,Package Management,PURL: From FOSDEM 2018 to international standard
+8763,760,795,35,1,H.2214,RISC-V,The ET Minion RISC-V ISA
+8714,765,795,30,1,K.3.601,FPGA and VLSI,From Specification to Silicon: Building a Tapeout Ready Custom eFPGA with the FABulous 2.0 Framework
+9313,775,795,20,1,K.3.401,Collaboration and content management,100-Day-Challenges: Advancing European Sovereign IT Together
+8796,780,795,15,1,AW1.126,Energy,My first steps in Energy
+8434,790,795,5,1,UB2.252A (Lameere),Databases,Real-Time AI Powered by RonDB
+9156,755,800,45,1,UB2.147,Robotics and Simulation,A Core Developer's insights on Gazebo's Future
+9680,770,800,30,1,UB4.136,Software Defined Storage,Demystifying the Mathematics of Erasure Coding
+8078,780,800,20,1,H.1302 (Depage),Network,Beyond MCP Servers: Why Network Automation Agents Need Knowledge Graphs
+9331,790,800,10,1,H.2215 (Ferrer),Social Web,Unlocking development with ActivityPub Client to Server API
+9185,795,800,5,3,UB2.252A (Lameere),Databases,"DuckDB in the Cloud: A Simple, Powerful SQL Engine for Your Lakehouse"
+9200,780,805,25,2,UB5.132,Security,Invisible Hypervisors: Stealthy Malware Analysis with HyperDbg
+9269,780,805,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,LaSuite.coop: A Public–Cooperative Model for Digital Commons
+8184,785,805,20,1,UD2.120 (Chavanne),AI Plumbers,Single-source cross-platform GPU LLM inference with Slang and Rust
+8246,785,805,20,2,K.4.601,Open Media devroom,Enabling Intelligent Media Playback on RISC-V: VLC with Whisper STT and Qwen T2T on Next-Gen RISC-V AI PCs
+8030,795,805,10,1,H.1301 (Cornil),Geospatial,A new stack for OpenStreetMap vector tiles
+8202,795,805,10,1,K.3.201,Package Management,Binary Dependencies: Identifying the Hidden Packages We All Depend On
+9523,800,805,5,1,UB2.252A (Lameere),Databases,"Cube, dbt and Grafana: the OSS stack that blends Data Analytics with Observability data"
+9780,750,810,60,7,UD2.218A,Funding the FOSS Ecosystem,Funding Lessons Learned Panel
+9062,780,810,30,1,H.1309 (Van Rijn),Browser and web platform,Making Web Components work: a framework's perspective.
+9317,780,810,30,2,UB4.132,FOSS on Mobile,Open-source HSM-based signing for AOSP-based projects with limited resources: Lessons from CalyxOS signing redesign
+9458,780,810,30,1,H.2213,Virtualization and Cloud Infrastructure,How I Turned a Raspberry Pi into an Open-Source Edge Cloud with OpenNebula
+9679,780,810,30,1,K.4.201,Modern Email,"Autocrypt 2: Post-Quantum-Cryptography and Reliable Deletion (""Forward-Secrecy"")"
+8902,785,810,25,1,UD6.215,GCC (GNU Toolchain),Libgomp Optimizations for Scheduler Guided OpenMP Execution in Cloud VMs
+8346,805,810,5,1,UB2.252A (Lameere),Databases,Data on Kubernetes / stateless storage
+8578,800,815,15,1,AW1.126,Energy,Real World Interoperability in EV Charging: The Tooling Stack Behind the EVerest Ecosystem
+8627,805,815,10,1,H.1301 (Cornil),Geospatial,Exploring time series bike share data with duckdb
+7971,790,820,30,1,UA2.118 (Henriot),Containers,Path Safety in the Trenches
+9617,800,820,20,1,K.3.401,Collaboration and content management,How the public sector can sustainably work with open source communities
+8013,735,825,90,1,UD6.203,Junior,Smart gadget making with MicroBlocks
+9735,735,825,90,1,UD6.205,Junior,Create games with microStudio
+7638,795,825,30,1,H.1308 (Rolin),eBPF,Extending AF_XDP for fast co-located packet transfer
+9460,805,825,20,1,K.4.601,Open Media devroom,"Machine Learning in GStreamer: Frameworks, Tensors, and Analytics"
+9486,805,825,20,1,H.1302 (Depage),Network,"Drag, Drop, and Deploy: Low-Code AI Agents for Network Ops"
+7876,815,825,10,1,H.1301 (Cornil),Geospatial,Keeping Spatial Scripting Sane
+6892,780,830,50,1,Janson,Main Track,An Efficient Git Workflow For High-Stakes Projects
+7811,780,830,50,1,K.1.105 (La Fontaine),Main Track (K-building),The challenges of FLOSS Office Suites
+8523,800,830,30,3,K.3.601,FPGA and VLSI,Open-source software toolchain for FPGA development with a focus on SoPCs
+8924,805,830,25,1,UB2.147,Robotics and Simulation,Introducing rclrs: the official ROS 2 client library for Rust
+9546,810,830,20,1,UD2.120 (Chavanne),AI Plumbers,Closing the Loop: A Self-Learning Compiler for AI Accelerators
+7464,780,835,55,1,H.3242,BOF/Unconference,Free Software in Portugal
+7628,780,835,55,2,K.4.401,BOF/Unconference,NGI Zero network meetup BOF
+9973,780,835,55,2,H.3244,BOF/Unconference,Zabbix Community Meetup
+10036,780,835,55,2,UD2.119,BOF/Unconference,Labgrid and Board Farming BOF
+8235,800,835,35,2,H.2214,RISC-V,Writing a network-capable BootROM for RISC-V prototype bring-up
+7706,805,835,30,2,UB4.136,Software Defined Storage,CephFS command auditing framework for quicker cluster rescue
+7367,810,835,25,1,UB5.132,Security,All Your Keyboards Are Belong To Us!
+9091,810,835,25,1,K.3.201,Package Management,The terrible economics of package registries and how to fix them
+9183,810,835,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,Scaling national open-source products across Europe: lessons learned from two years of cross-border state collaboration
+9508,815,835,20,1,UB2.252A (Lameere),Databases,Delegating SQL Parsing to PostgreSQL
+7625,820,835,15,2,AW1.126,Energy,Rust Meets the Grid: Building OpenLEADR-rs for Real-World Demand Response
+7803,825,835,10,1,H.1301 (Cornil),Geospatial,A crowd-sourced open data site for memorial benches!
+9545,780,840,60,3,UB5.230,Legal & Policy,CRA – Role of Free Software and Q&A
+8598,810,840,30,1,H.1309 (Van Rijn),Browser and web platform,The Web Platform on Linux devices with WebKit: where are we now?
+8602,810,840,30,2,H.2213,Virtualization and Cloud Infrastructure,Weaving the Fabric: EVPN overlays for multi-cluster KubeVirt deployments
+8820,810,840,30,2,UB4.132,FOSS on Mobile,NewPipe - Porting an Android app to Sailfish OS
+9731,810,840,30,1,K.4.201,Modern Email,Rspamd: A Year of Features and LLM-Assisted Development
+9800,815,840,25,1,UD6.215,GCC (GNU Toolchain),"ga68, the GNU Algol 68 Compiler"
+9720,820,840,20,2,UA2.118 (Henriot),Containers,System resource reporting in containers
+9622,830,840,10,1,H.1302 (Depage),Network,Terabits without Tall Tales: Reproducible Packet & Session Benchmarks in FD.io (CSIT + VPP)
+8729,835,845,10,1,H.1301 (Cornil),Geospatial,BIMS: An Open-Source Platform for Biodiversity Data and Decision-Making
+8538,820,850,30,1,UD2.218A,Funding the FOSS Ecosystem,Nominet DNS Fund – what can we learn?
+8780,825,850,25,2,K.3.401,Collaboration and content management,"What's new in BlockNote? (The Block-Based, Notion-Style Editor)"
+7463,830,850,20,1,K.4.601,Open Media devroom,"imquic, a QUIC library for real-time media"
+7566,840,850,10,1,UB4.132,FOSS on Mobile,IzzyOnDroid Download Statistics
+7795,840,850,10,1,H.2215 (Ferrer),Social Web,Federated Bookmark Sharing
+8331,840,850,10,1,UA2.118 (Henriot),Containers,Run your 3D printer on Kubernetes
+9916,840,850,10,3,UD2.208 (Decroly),Tool the Docs,Welcome to the Tool The Docs dev room
+8003,825,855,30,2,H.1308 (Rolin),eBPF,Lightweight XDP Profiling
+9167,835,855,20,1,UD2.120 (Chavanne),AI Plumbers,"One GPU, Many Models: What Works and What Segfaults"
+7722,845,855,10,1,H.1301 (Cornil),Geospatial,Lessons from teaching 100+ beginners to use the OpenStreetMap
+8811,835,860,25,1,UB2.147,Robotics and Simulation,Open-Source Robotics in Practice: Lessons from Upkie Wheeled Bipeds
+7446,840,860,20,1,UB2.252A (Lameere),Databases,Replicating Transactional Databases to ClickHouse : Transaction Log Analysis and Time Travel
+8341,850,860,10,1,UB4.132,FOSS on Mobile,Introducing Cardinal: a different approach of open source maps app
+7736,840,865,25,2,AW1.120,Building Europe’s Public Digital Infrastructure,Forging Digital Sovereignty Ground Up through Local Governments with Open Source Public Digital Infrastructure
+7797,840,865,25,1,K.3.201,Package Management,Package Management Learnings from Homebrew
+8252,840,865,25,1,UB5.132,Security,The invisible key: Securing the new attack vector of OAuth tokens
+8409,840,865,25,2,AW1.126,Energy,Lighten net congestion with the open source Transformer Thermal model
+8500,845,865,20,1,H.1302 (Depage),Network,Scaling Secure Network Functions: High-Performance IPsec with FD.io VPP for VNFs and CNFs
+8428,850,865,15,1,UD2.208 (Decroly),Tool the Docs,Managing Documentation Complexity: SEAPATH's Approach to Wiki Refactoring
+7385,840,870,30,1,UB4.136,Software Defined Storage,"Ceph mgmt-gateway: A Single, Secure Entry Point for Management and Monitoring"
+8326,840,870,30,1,H.1309 (Van Rijn),Browser and web platform,The Servo project and its impact on the web platform ecosystem
+9589,840,870,30,2,H.2213,Virtualization and Cloud Infrastructure,Building Cloud Infrastructure for AI
+9725,840,870,30,3,K.4.201,Modern Email,Cascading Spy Sheets: The Privacy & Security Implications of CSS in Emails
+8674,845,870,25,1,UD6.215,GCC (GNU Toolchain),Tentative Definition of the Secret Attribute in GCC
+7339,850,870,20,1,UA2.118 (Henriot),Containers,WordPress at Scale
+9242,850,870,20,1,H.2215 (Ferrer),Social Web,The Social Web and Digital Sovereignty: Building Social Advocacy Networks in and for Europe.
+9771,850,870,20,1,K.4.601,Open Media devroom,Open Source video mixing and syncing with real-time control
+9353,840,875,35,1,H.2214,RISC-V,"Upstream Embedded Linux on RISC-V SBCs: The Past, Present and Future"
+9187,865,875,10,1,UB4.132,FOSS on Mobile,"A quick look at Android release names, tags and build numbers (lightning talk)"
+9766,870,875,5,8,K.3.601,Railways and Open Transport,Welcome to the Railways and Open Transport Devroom
+7979,855,880,25,1,K.3.401,Collaboration and content management,Let's put Cristal everywhere - How to embed wikis in heterogeneous web platforms
+9150,860,880,20,1,UD2.120 (Chavanne),AI Plumbers,OneAI: An Open-Source Framework for Managing AI Models at Scale
+8314,855,885,30,1,H.1308 (Rolin),eBPF,XDP Virtual Server: An eBPF Load Balancer library
+7940,865,885,20,1,UB2.252A (Lameere),Databases,You do not need an ORM
+9234,875,885,10,1,UB4.132,FOSS on Mobile,Bringing OpenHarmony to Phones: Lessons from the Oniro Porting Effort
+7068,840,890,50,1,K.1.105 (La Fontaine),Main Track (K-building),Libreboot: Free Your BIOS Today!
+7187,840,890,50,1,Janson,Main Track,Pull requests maintainers will love to review
+8208,860,890,30,3,UD2.218A,Funding the FOSS Ecosystem,Understanding and advancing research software grant funding models
+8652,865,890,25,1,UB2.147,Robotics and Simulation,Middleware Pain? Meet iceoryx2
+7762,870,890,20,2,H.1302 (Depage),Network,"So you want to do RDMA programming? RTRS: An easy to use, reliable high speed transport library over RDMA"
+9817,840,895,55,1,UD2.119,BOF/Unconference,Hare community meetup
+9904,840,895,55,2,K.4.401,BOF/Unconference,Reproducible Builds Meetup
+9956,840,895,55,2,H.3244,BOF/Unconference,Open Source in Automotive BoF
+9971,840,895,55,2,H.3242,BOF/Unconference,GNU Radio
+9548,860,895,35,1,H.1301 (Cornil),Geospatial,"JupyterGIS — Interactive, Collaborative, and Client-Side Geospatial Computing in JupyterLab"
+7331,870,895,25,1,UB5.132,Security,Dynamic Bot Blocking with Web-Server Access-Log Analytics
+7340,870,895,25,2,AW1.126,Energy,Why our society needs free and open power grid data
+7685,870,895,25,1,UD2.208 (Decroly),Tool the Docs,LaSuite Docs : open source collaborative documentation platform
+8254,870,895,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,Flurfunk: Building sovereign network infrastructure in a real-world government agency
+9667,840,900,60,1,UB5.230,Legal & Policy,"The story of the Vizio lawsuit - a historic case for user rights, nearly complete!"
+8691,870,900,30,2,H.2213,Virtualization and Cloud Infrastructure,Your Workloads Can Lose Some Weight: WebAssembly on Kubernetes
+8899,870,900,30,3,H.2215 (Ferrer),Social Web,"Building a sustainable italian fediverse: overcoming technical, adoption and moderation challenges"
+9315,870,900,30,2,K.4.201,Modern Email,Open Buro: Integrating applications to create a Smart Platform Experience
+9675,870,900,30,5,H.1309 (Van Rijn),Browser and web platform,Browser in 2026 - panel discussion
+9505,875,900,25,1,K.3.601,Railways and Open Transport,Digital disruption in the public transport sector through open source community engagement
+9064,890,900,10,1,UB4.132,FOSS on Mobile,Collabora Office Can Finally Run on Mobile Linux
+7783,875,905,30,1,UB4.136,Software Defined Storage,Ceph S3 - Dynamic Placement and Optimized Retention
+8393,885,905,20,1,UD2.120 (Chavanne),AI Plumbers,Vulkan API for Machine Learning? Competing with CUDA and ROCm in llama.cpp
+8546,900,905,5,1,UA2.114 (Baudoux),CRA in practice,Welcome to the Devroom
+9713,900,905,5,3,UA2.118 (Henriot),Nix and NixOS,Nix and NixOS devroom opening
+9827,900,905,5,3,UD6.215,LLVM,Welcome to the LLVM dev room
+9023,885,910,25,2,K.3.401,Collaboration and content management,Document interopability and conversion: it shouldn’t be that hard!
+8530,890,910,20,1,UB2.252A (Lameere),Databases,Working with Filesystem in Time Series Database
+8781,900,910,10,1,UB4.132,FOSS on Mobile,Mainline kernel for Fairphones - 2026 update
+7583,885,915,30,1,H.1308 (Rolin),eBPF,A Unified I/O Monitoring Framework Using eBPF
+9587,895,915,20,1,H.1302 (Depage),Network,"The Russian Censorship Circumvention, Tom’s Traps, and Jerry’s VPN: A 5-Year Journey"
+9691,910,915,5,1,UD2.120 (Chavanne),AI Plumbers,Running tinygrad and ggml on microcontroller NPUs
+8006,895,920,25,2,UB2.147,Robotics and Simulation,Precision Landing with PX4 and ROS 2 using Aruco Markers
+8911,900,920,20,1,K.3.201,"BSD, illumos, bhyve, OpenZFS",The state of gaming on FreeBSD
+9512,905,920,15,1,UD6.215,LLVM,Experimenting with the AArch64 Pointer Authentication (PAuth) ABI on bare-metal.
+7131,900,925,25,1,Janson,Main Track,How to keep Open Source open without leaving our communities open to threats
+7520,900,925,25,3,UB5.132,Security,Finding backdoors with fuzzing
+7926,900,925,25,1,K.1.105 (La Fontaine),Main Track (K-building),"Running Wikipedia on Bare Metal, Open Source, and a Healthy Dose of Caching"
+8057,900,925,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,Open Source Approaches to Secure Data Exchange in South Africa's Digital Public Infrastructure
+8212,900,925,25,1,AW1.126,Energy,"Building a Distributed, Transparent Energy Network for The Hague’s Smart Beach"
+9687,900,925,25,2,K.3.601,Railways and Open Transport,"Europe’s New Mobility Architecture: MMTIS, NAPCORE, TSI Telematics and the Future of Multimodal & Railway Standards"
+9702,900,925,25,1,UD2.208 (Decroly),Tool the Docs,Stop chopping onions and extend Markdown without tears
+8540,905,925,20,1,UA2.114 (Baudoux),CRA in practice,Software Supply Chain Strategy at Deutsche Bahn
+9340,905,925,20,1,UA2.118 (Henriot),Nix and NixOS,Nixpkgs Clarity: Correcting Nix package license metadata
+8918,915,925,10,1,UB4.132,FOSS on Mobile,postmarketOS: Reliability in 2026
+8280,920,925,5,1,UD2.120 (Chavanne),AI Plumbers,The Hidden Cost of Intelligence: The Energy Footprint of AI from Code to GPU Kernels
+7748,840,930,90,3,UD6.205,Junior,Luanti mod programming
+8275,840,930,90,1,UD6.203,Junior,Let's Code Trees
+7337,900,930,30,1,K.4.201,Modern Email,Messages: how a French government agency broke free of IMAP
+8049,900,930,30,1,H.1309 (Van Rijn),Browser and web platform,The Gaps we Inherit
+8916,900,930,30,1,UB5.230,Legal & Policy,"""Online Safety"" laws: reflections for FOSS projects"
+9099,900,930,30,1,UA2.220 (Guillissen),Python,The Bakery: How PEP810 sped up my bread operations business
+9194,900,930,30,3,UD2.218A,Funding the FOSS Ecosystem,Securing the Next Grant: Early Insights on Aligning FOSS and Funders
+9481,900,930,30,2,H.2213,Virtualization and Cloud Infrastructure,Mobility of Virtual Machines in Kubernetes clusters: Cross-Cluster Live Migration and Storage Live Migration
+7716,905,930,25,2,K.4.601,Bioinformatics & Computational Biology,Workflows made easy: the nf-core community
+9625,925,930,5,2,K.3.601,Railways and Open Transport,Awesome NAPCORE Tools: A Community Registry for European Mobility Data Tools
+8021,900,935,35,2,H.1301 (Cornil),Geospatial,Build Reusable EO Workflows using openEO in the Copernicus Data Space Ecosystem
+8356,925,935,10,2,UB2.147,Robotics and Simulation,"Simple, Safe, Open: Building Your First ROS 2 Rover with Rust and Pixi"
+9692,930,935,5,1,UD2.120 (Chavanne),AI Plumbers,Lowering the barrier of entrance in AI-native system development
+8571,910,940,30,2,H.2215 (Ferrer),Social Web,How to level up the fediverse
+9517,910,940,30,1,UB4.136,Software Defined Storage,Implementing S3-fronted cold storage at CERN
+8453,915,940,25,1,K.3.401,Collaboration and content management,Collabora Office - off & on collaboration
+9767,915,940,25,2,UB2.252A (Lameere),Databases,Contributing to MariaDB & Postgres
+9753,920,940,20,1,H.1302 (Depage),Network,Boring filter: The anatomy of a network sandbox for Android
+8550,915,945,30,1,H.1308 (Rolin),eBPF,String kfuncs - simplifying string handling in eBPF programs
+7798,925,945,20,1,K.3.201,"BSD, illumos, bhyve, OpenZFS",Valgrind for DragonFly/Net/Open BSD?
+8064,925,945,20,1,UD6.215,LLVM,Hotpatching ClickHouse in production with XRay
+8403,930,945,15,2,K.4.601,Bioinformatics & Computational Biology,Building Open Research Infrastructure: Connecting the Lab Bench to Computational Analysis with RSpace & Galaxy
+8905,935,945,10,1,UB2.147,Robotics and Simulation,Vehicle Dynamics Sim: accurately and easily simulate actuation limits
+8773,930,950,20,1,UA2.114 (Baudoux),CRA in practice,CRA-by-Design: Protocol-Embedded Compliance for EV Charging Infrastructure
+9219,930,950,20,2,UA2.118 (Henriot),Nix and NixOS,"libre.sh 9 years later, how Nix is used in an integrated platform powering digitial sovereignty"
+9633,930,950,20,1,K.3.601,Railways and Open Transport,the Mobility Database
+9685,900,955,55,3,UD2.119,BOF/Unconference,Version control is changing! BOF
+9960,900,955,55,1,H.3242,BOF/Unconference,"Pulling 32-bit time_t Asbestos out of the Open Source Ecosystem: Mapping, Triaging, and Coordinating 2038-class Rollover Remediation"
+9968,900,955,55,1,K.4.401,BOF/Unconference,Vulnerability today: What's the state of Open Source vulnerability management?
+9972,900,955,55,2,H.3244,BOF/Unconference,GNOME Newcomers
+10074,900,955,55,1,UA4.222,BOF/Unconference,BoF: Dracut
+8327,920,955,35,1,H.2214,RISC-V,RISC-V Hardware Is Here. What About Software?
+7171,930,955,25,1,Janson,Main Track,What do we mean when we say Sovereign AI?
+7794,930,955,25,1,K.1.105 (La Fontaine),Main Track (K-building),What happened to RubyGems and what can we learn?
+8585,930,955,25,2,AW1.126,Energy,Building OpenSTEF 4.0 Alpha
+8639,930,955,25,1,UB5.132,Security,Island: Sandboxing tool powered by Landlock
+9109,930,955,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,"Code, Quality, Trust: How openCode and the Badge Programme Strengthen Digital Sovereignty"
+9711,930,955,25,1,UD2.208 (Decroly),Tool the Docs,Get your docs in a row with Docling
+7774,945,955,10,1,UB2.147,Robotics and Simulation,Productionising ROS when you have no choice (with Bazel)
+9033,950,955,5,1,UA2.118 (Henriot),Nix and NixOS,Eilean: Self-hosted digital islands
+7754,930,960,30,1,K.4.201,Modern Email,"JMAP for Everything (Destroy All Monsters): JMAP Calendar, Contacts, Files"
+7766,930,960,30,1,UA2.220 (Guillissen),Python,"The GIL and API Performance: Past, Present, and Free-Threaded Future"
+8253,930,960,30,1,H.1309 (Van Rijn),Browser and web platform,Modern security features for web apps
+8487,930,960,30,1,H.2213,Virtualization and Cloud Infrastructure,Lima v2.0: expanding the focus to hardening AI
+8907,930,960,30,1,UB4.132,FOSS on Mobile,Photos and Video Recording on Mobile Phones
+7659,940,960,20,1,UD2.120 (Chavanne),AI Plumbers,Supercharging LLM serving with Dynamo
+9712,940,960,20,2,H.2215 (Ferrer),Social Web,Fediverse Integration into (EU) Public Administration - A Fantastic FediVariety Circus
+7806,945,960,15,1,K.4.601,Bioinformatics & Computational Biology,Building Everything with Nothing – Harnessing Nix for Bioinformatics
+8408,945,960,15,1,K.3.401,Collaboration and content management,Collaborative slideshow with Collabora Online
+8887,955,960,5,1,UA2.118 (Henriot),Nix and NixOS,"TAPPaaS: A resilient, trusted, automated private cloud based on NixOS"
+8603,945,965,20,2,H.1302 (Depage),Network,OpenPERouter: Turning Your Kubernetes Nodes into a Provide Edge Router
+9057,945,965,20,1,UB2.252A (Lameere),Databases,Magical Mystery Tour: A Roundup of Observability Datastores
+9012,955,965,10,1,UB2.147,Robotics and Simulation,ArduPilot Advanced Integration
+9004,940,970,30,1,UD2.218A,Funding the FOSS Ecosystem,Build your funding toolkit
+9014,950,970,20,1,UD6.215,LLVM,"GPU Offloading in LLVM: Architecture, API, and Plugins"
+9233,940,975,35,1,H.1301 (Cornil),Geospatial,Climate × Health Pulse: Open Geospatial Prototype for Climate-Aware County Health Planning in Kenya
+7769,945,975,30,1,UB4.136,Software Defined Storage,Smoother CephFS Experience With Umbrella Release
+8239,950,975,25,2,K.3.201,"BSD, illumos, bhyve, OpenZFS",smolBSD: boots faster than its shadow!
+9663,950,975,25,1,K.3.601,Railways and Open Transport,The state of open data in Czech public transport
+8416,955,975,20,1,UA2.114 (Baudoux),CRA in practice,Erlang/OTP’s journey toward CRA compliance
+9018,960,975,15,2,AW1.126,Energy,µSolarVerter - Open Solar Power for All
+7777,965,980,15,1,K.4.601,Bioinformatics & Computational Biology,nf-core proteinfold: a community-driven open source pipeline for deep learning based protein structure prediction methods
+9162,970,980,10,1,H.2215 (Ferrer),Social Web,The needs of civil institutions for The Next Socials
+7646,975,980,5,1,K.3.601,Railways and Open Transport,From first FLOSS Poznań public transport app to global coverage with Transitous
+7888,960,985,25,1,UD2.208 (Decroly),Tool the Docs,Why our HTML Docs don't just `Print` and what to do about it
+8791,960,985,25,2,AW1.120,Building Europe’s Public Digital Infrastructure,Building Digital Workplace Solutions on top of Foundational Libraries (BlockNote and Yjs)
+9279,960,985,25,1,UB5.132,Security,Using Capslock analysis to develop seccomp filters for Rust (and other) services
+8990,965,985,20,1,UA2.118 (Henriot),Nix and NixOS,NixOS for Deterministic Distributed-System Benchmarking
+9394,965,985,20,2,UD2.120 (Chavanne),AI Plumbers,"Taming the LLM Zoo with Docker Model Runner: Inference with OCI Artifacts, llama.cpp, and vLLM"
+9681,980,985,5,1,K.3.601,Railways and Open Transport,Crowdsourcing Delay Information
+9457,930,990,60,4,UB5.230,Legal & Policy,Interoperability regulation in the EU: Opening iOS and Android for Free Software
+7818,960,990,30,1,K.4.201,Modern Email,Stalwart: Can Open Source do Gmail-scale Email?
+8080,960,990,30,2,UB4.132,FOSS on Mobile,UnifiedPush - Push notifications. Decentralized and Open Source
+8265,960,990,30,1,H.1308 (Rolin),eBPF,eBPF with Nix: laptop to testbed
+8963,960,990,30,1,H.1309 (Van Rijn),Browser and web platform,"Resumable uploads on the web: past, present and future"
+9075,960,990,30,1,UA2.220 (Guillissen),Python,"Modern Python monorepo with `uv`, `workspaces`, `prek` and shared libraries"
+9427,960,990,30,1,H.2213,Virtualization and Cloud Infrastructure,Arming Cloud Computing Continuum: Hunting vulnerabilities in open source hybrid clouds
+7595,965,990,25,1,K.3.401,Collaboration and content management,We Need to Support Authors Better to Deliver Accessible Content
+8502,970,990,20,1,H.1302 (Depage),Network,"Scaling GoBGP: Lessons from Building a Dynamic, API‑Driven BGP Control Plane"
+9076,970,990,20,1,UB2.252A (Lameere),Databases,Multi writer CDC Challenges
+9144,980,990,10,1,H.2215 (Ferrer),Social Web,A wild FASP appears! Integrating your app with Fediverse Auxiliary Service Providers
+8315,985,990,5,2,UA2.118 (Henriot),Nix and NixOS,LILA: decentralized reproducible-builds verification for the NixOS ecosystem
+7341,960,995,35,1,H.2214,RISC-V,Kubernetes on RISC-V: An Open Hardware Odyssey
+8355,975,995,20,1,UD6.215,LLVM,OrcJIT at Scale with the llvm-autojit Plugin
+8834,980,995,15,1,K.4.601,Bioinformatics & Computational Biology,ProtVista: Open-Source Protein Feature Visualisation with reusable Web Components
+9260,980,995,15,1,AW1.126,Energy,Making of a modern power systems software
+8583,985,995,10,1,K.3.601,Railways and Open Transport,DB InfraGO's OpenStation: NeTEx + SIRI for railway stations
+9047,990,995,5,1,UA2.118 (Henriot),Nix and NixOS,Opam's Nix system dependency mechanism
+8151,980,1000,20,1,K.3.201,"BSD, illumos, bhyve, OpenZFS",(Re)Building a next gen system package Manager and Image management tool
+8941,980,1000,20,1,UA2.114 (Baudoux),CRA in practice,CRA Compliance in Embedded Systems: A Practical Look from the Yocto Project World
+7409,960,1010,50,1,K.1.105 (La Fontaine),Main Track (K-building),Zero-Downtime Upgrades: PostgreSQL and OS/glibc at Global Scale
+8287,960,1010,50,12,Janson,Main Track,Lightning lightning talks 1
+7401,980,1010,30,1,UD2.218A,Funding the FOSS Ecosystem,The Funding Gap in FOSS: What We Learned and How to Close It
+9677,980,1010,30,2,UB4.136,Software Defined Storage,Challenges and solutions implementing an Open Source multiprotocol stack
+7316,990,1010,20,1,H.2215 (Ferrer),Social Web,Decentralised Badges with BadgeFed: Implementing ActivityPub-based Credentials for Non Profits
+8120,990,1010,20,3,UD2.120 (Chavanne),AI Plumbers,From Infrastructure to Production: A Year of Self-Hosted LLMs
+7898,995,1010,15,1,K.4.601,Bioinformatics & Computational Biology,Helping to Mend the Disconnect Between Biological Research and Medicine: A tale of two -- different -- kinds of graphs
+9888,960,1015,55,1,H.3242,BOF/Unconference,Arch Linux meetup BOF
+9965,960,1015,55,2,K.4.401,BOF/Unconference,Perl & Raku community BoF
+9978,960,1015,55,1,H.3244,BOF/Unconference,Zephyr RTOS Community BoF
+10027,960,1015,55,1,UD2.119,BOF/Unconference,"Reticulum Community Meetup: Implementations, Migration, and Future"
+10073,960,1015,55,1,UA4.222,BOF/Unconference,Friendly Functional Languages Show and Tell
+8644,970,1015,45,3,UB2.147,Robotics and Simulation,The Technical Stacks Behind Botronics’ iXi Autonomous Golf Trolley
+9024,980,1015,35,1,H.1301 (Cornil),Geospatial,"Planes, Ships, Birds - building real-time visualizations with ClickHouse"
+8479,990,1015,25,1,UB5.132,Security,The Open-Weight Dilemma: Mitigating AI Cyber Risks Without Killing Open Source
+9207,990,1015,25,1,AW1.120,Building Europe’s Public Digital Infrastructure,From Vendor Lock-in to Resilient Digital Ecosystems: Leading Change in Europe's Public Digital Infrastructure
+9707,990,1015,25,1,UD2.208 (Decroly),Tool the Docs,How Apache Superset reinvented (and re-engineered) its world documentation
+7693,995,1015,20,1,UB2.252A (Lameere),Databases,"Inverted database indexes: The why, the what, and the how."
+8497,995,1015,20,1,K.3.601,Railways and Open Transport,OTP Finds a way
+8671,995,1015,20,1,H.1302 (Depage),Network,STUNMESH-go: Building P2P WireGuard Mesh Without Self-Hosted Infrastructure
+8896,1000,1015,15,1,AW1.126,Energy,PyPSA v1.0: Introducing Modeling Under Uncertainty
+7315,990,1020,30,2,H.1308 (Rolin),eBPF,PythonBPF - writing eBPF programs in Python
+8014,990,1020,30,1,UA2.220 (Guillissen),Python,"PyInfra: Because Your Infrastructure Deserves Real Code in Python, Not YAML Soup"
+8382,990,1020,30,1,H.1309 (Van Rijn),Browser and web platform,Cleaning Up Local Mess: Firefox's Implementation of Local Network Access
+8509,990,1020,30,1,K.4.201,Modern Email,WildDuck: Rethinking Email Server Architecture for the Cloud Era
+9280,990,1020,30,1,UB4.132,FOSS on Mobile,Phosh: What's new and where are we going?
+9562,990,1020,30,2,H.2213,Virtualization and Cloud Infrastructure,Go BGP or go home: simplifying KubeVirt VM's ingress with your favorite routing protocol
+8507,995,1020,25,2,K.3.401,Collaboration and content management,Integrating open source telephony into a digital workplace
+9263,1000,1020,20,1,UA2.118 (Henriot),Nix and NixOS,"Look ma, no secrets! - bootstrapping cryptographic trust in my homelab using NixOS, UKIs, TPMs and SPIFFE"
+9683,1000,1020,20,1,UD6.215,LLVM,Generating Programmable NPUs from Linalg with MLIR and CIRCT
+9061,1005,1020,15,2,UA2.114 (Baudoux),CRA in practice,Building CRA-Ready Open Source Communities: The Critical Role of Community Managers
+8756,1010,1020,10,1,H.2215 (Ferrer),Social Web,Splinter - Split long articles into Mastodon threads
+8949,1010,1025,15,1,K.4.601,Bioinformatics & Computational Biology,Gen: Git for genomes
+8257,1020,1025,5,1,UA2.118 (Henriot),Nix and NixOS,Declarative VMs: Because infrastructure should be simple
+8665,1005,1030,25,2,K.3.201,"BSD, illumos, bhyve, OpenZFS",Dancing with Daemons: Porting Swift to FreeBSD
+7857,1025,1030,5,1,UA2.118 (Henriot),Nix and NixOS,Building a digital inventory with NixOS modules
+8767,945,1035,90,1,UD6.203,Junior,The Well-Tempered Noise - Compute Music from Everyday Sounds in Snap!
+9858,945,1035,90,1,UD6.205,Junior,Scratch Workshop
+7640,1000,1035,35,2,H.2214,RISC-V,How Secure Are Commercial RISC-V CPUs?
+9538,1015,1035,20,1,K.3.601,Railways and Open Transport,Probabilistic Turn-By-Turn Directions for Public Transport
+8764,1015,1040,25,1,UD2.120 (Chavanne),AI Plumbers,A practical introduction to the ET platform.
+7431,1020,1040,20,1,H.1302 (Depage),Network,"Going full IPv6 in Kubernetes: No limits, just 128 bits!"
+9285,1020,1040,20,1,UB2.252A (Lameere),Databases,"Apache Arrow, Hostage Negotiator: Revisiting the case for Client Protocol Redesign"
+7703,1015,1045,30,2,UB4.136,Software Defined Storage,A CSI-Based Tiered Storage Plan: Accelerating Cloud Block Storage with Local Disks
+7679,1020,1045,25,1,UD2.208 (Decroly),Tool the Docs,Automating Documentation: From DSL to Dynamic Docs with Asciidoctor and Antora
+7808,1020,1045,25,1,UB5.132,Security,It's Time to Audit Open Source: Success Stories with OSTIF
+7880,1020,1045,25,1,Janson,Main Track,Adversarial Interoperability - Writing a Microsoft Bob application
+8360,1020,1045,25,1,AW1.126,Energy,Tracking the Open-Source Energy Modelling Ecosystem: Insights for Smarter Tool Selection
+8441,1020,1045,25,2,UB2.147,Robotics and Simulation,"ROS-Z: A Rust/Zenoh-native stack, fully ROS 2-compliant"
+8889,1020,1045,25,2,AW1.120,Building Europe’s Public Digital Infrastructure,TAPPaaS: A Sovereign PaaS Blueprint for Europe’s Public and Civic Sector
+9274,1020,1045,25,4,UA2.114 (Baudoux),CRA in practice,Panel: From Minimum Compliance to Meaningful Stewardship
+8011,1025,1045,20,1,UD6.215,LLVM,WebAssembly Debugging with LLDB
+8748,1030,1045,15,1,K.4.601,Bioinformatics & Computational Biology,dingo: a Python package for metabolic flux sampling
+7732,1020,1050,30,1,UB4.132,FOSS on Mobile,Running mainline Linux on the Unisoc-based Jolla C2
+7849,1020,1050,30,2,UD2.218A,Funding the FOSS Ecosystem,"Ecosystems, Not Projects: Rethinking Open Source Foundation Funding"
+8110,1020,1050,30,1,H.1309 (Van Rijn),Browser and web platform,Beyond JavaScript: Wasm GC present and future
+8532,1020,1050,30,1,H.1308 (Rolin),eBPF,Using eBPF within your Python program using EBPFCat
+8886,1020,1050,30,1,UA2.220 (Guillissen),Python,Ducks to the rescue - ETL using Python and DuckDB
+9596,1020,1050,30,2,H.2213,Virtualization and Cloud Infrastructure,Kubewarden: SUSE Platform Engineering team's swiss army knife
+9693,1020,1050,30,1,K.4.201,Modern Email,"Dovecot - Replicating replication: highly available, open source Dovecot 2.4 servers"
+7825,1025,1050,25,1,K.3.401,Collaboration and content management,Stronger interop through HTML and better tooling.
+8357,1030,1050,20,2,H.2215 (Ferrer),Social Web,"Bonfire: Building Modular, Consentful, and Federated Social Networks"
+9085,1020,1055,35,1,H.1301 (Cornil),Geospatial,Cave surveying - GIS with a Z-axis
+8113,1035,1055,20,1,UA2.118 (Henriot),Nix and NixOS,Describing Nix closures using SBOMs
+8624,1035,1055,20,1,K.3.601,Railways and Open Transport,Citybikes: scraping the world for bike sharing data so you don't have to
+9270,1035,1060,25,2,K.3.201,"BSD, illumos, bhyve, OpenZFS",Bringing BSD Applications on Linux container platforms with urunc
+7994,1045,1060,15,1,K.4.601,Bioinformatics & Computational Biology,Avoid information leakage pitfalls while doing AI in bioinformatics
+8622,1055,1060,5,1,UA2.118 (Henriot),Nix and NixOS,"Nixss, a Nix library for building static sites"
+8065,1045,1065,20,1,UB2.252A (Lameere),Databases,From Disks to Distributed: Our Journey of Database Evolution in the Cloud
+8165,1045,1065,20,1,UD2.120 (Chavanne),AI Plumbers,Zero to matmul with the ET-SoC-1
+9524,1045,1065,20,1,H.1302 (Depage),Network,A Toolset for the Internet of Threads (IoTh): Fine-Grained IPv6 Networking in User Space
+8413,1050,1065,15,2,UA2.114 (Baudoux),CRA in practice,VEX - Cutting through the Noise in Software Supply Chain Security
+8862,1050,1065,15,1,H.1309 (Van Rijn),Browser and web platform,High-Speed Linux Application Execution in the Browser with Binary Translation
+9146,1060,1065,5,1,UA2.118 (Henriot),Nix and NixOS,NixOS on routers
+8112,1020,1070,50,1,K.1.105 (La Fontaine),Main Track (K-building),How to Make Package Managers Scream
+7333,1050,1070,20,1,K.4.201,Modern Email,Performances tests with Gatling IMAP
+8481,1050,1070,20,1,H.2215 (Ferrer),Social Web,Fedify: Building ActivityPub servers without the pain
+9041,1050,1070,20,1,UD6.215,LLVM,llvm-mingw
+6913,1020,1075,55,1,H.3244,BOF/Unconference,DevOpsDays & Cloud Native Days BoF
+7455,1020,1075,55,2,H.3242,BOF/Unconference,Translations and Weblate BoF
+9986,1020,1075,55,1,UD2.119,BOF/Unconference,E-Paper | color — fast — open source
+10068,1020,1075,55,1,K.4.401,BOF/Unconference,Special-Purpose Linux Operating Systems Meetup BOF
+10070,1020,1075,55,1,UA4.222,BOF/Unconference,NetworkManager meetup
+9136,1040,1075,35,2,H.2214,RISC-V,Can’t fork a semiconductor? Hold my beer… Introducing the Unified RISC-V IP Access Platform
+7652,1050,1075,25,1,Janson,Main Track,raylib: a 12-year adventure as a solo-maintainer
+8591,1050,1075,25,2,UD2.208 (Decroly),Tool the Docs,Reducing Technical Debt with Reproducible Shell Workflows: The BCM5719 OSS Firmware as a Case Study.
+9158,1050,1075,25,1,AW1.126,Energy,"From Code to Models-as-Data: GEMS, a High-Level Language for Energy System Modelling"
+9247,1050,1075,25,2,AW1.120,Building Europe’s Public Digital Infrastructure,Securing the software supply chain for the public sector
+9343,1050,1075,25,1,UB5.132,Security,Supply chain security meets AI: Detecting AI-generated code
+9408,1050,1075,25,2,UB2.147,Robotics and Simulation,EasyNav: An open-source framework for navigating everywhere
+8883,1055,1075,20,1,K.3.601,Railways and Open Transport,"Scaling Mobility Flow Visualization: Origin-Destination Data with DuckDB, Flowmap.gl, and SQLRooms"
+8317,1060,1075,15,1,K.4.601,Bioinformatics & Computational Biology,Movement: a Python toolbox for analysing motion tracking data
+9696,1020,1080,60,5,UB5.230,Legal & Policy,Unique Challenges in Elected Governing Bodies for FOSS
+7695,1050,1080,30,1,UA2.220 (Guillissen),Python,"Is it time for a Django Admin rewrite? If so, how?"
+8031,1050,1080,30,2,UB4.136,Software Defined Storage,The Invisible Payload: A Generic Zero-Copy Architecture
+8816,1050,1080,30,1,UB4.132,FOSS on Mobile,Running GNOME OS on mobile phones
+9224,1050,1080,30,1,H.1308 (Rolin),eBPF,Aya - what's new in Rust for eBPF?
+9621,1050,1080,30,1,H.2213,Virtualization and Cloud Infrastructure,VDI on KubeVirt
+7403,1055,1080,25,1,K.3.401,Collaboration and content management,POSSE content with Drupal using Nostr
+9038,1065,1080,15,1,UA2.114 (Baudoux),CRA in practice,First steps towards CRA conformity. A practical introduction to cybersecurity risk management.
+9799,1060,1090,30,3,UD2.218A,Funding the FOSS Ecosystem,OSS funding in industry and large enterprises
+9094,1065,1090,25,1,K.3.201,"BSD, illumos, bhyve, OpenZFS","Optimising kernels and file systems for PostgreSQL, a cross-project talk"
+7773,1070,1090,20,2,UB2.252A (Lameere),Databases,Federating Databases with Apache DataFusion: Open Query Planning and Arrow-Native Interoperability
+8432,1070,1090,20,2,UD2.120 (Chavanne),AI Plumbers,"All in RISC-V, RISC-V All in AI: Solving Real AI Compute Challenges with DeepComputing & Tenstorrent"
+8856,1070,1090,20,1,H.2215 (Ferrer),Social Web,Friendica - Hidden in plain sight since 2025
+9386,1070,1090,20,1,K.4.201,Modern Email,Online tooling to check mail config [internet.nl etc.]
+9571,1070,1090,20,1,H.1302 (Depage),Network,Building an Open Source Private 5G Network: A Practical Blueprint
+8690,1075,1090,15,1,K.4.601,Bioinformatics & Computational Biology,EDEN: A modular platform for neural simulator research
+7835,1060,1095,35,1,H.1301 (Cornil),Geospatial,Millipede and Centipede-RTK: centimeter-level GNSS positioning for the rest of us
+7563,1065,1095,30,1,H.1309 (Van Rijn),Browser and web platform,Implementing Streams Spec in Servo web engine
+8153,1075,1095,20,1,UA2.118 (Henriot),Nix and NixOS,Document your Nix code with Sphinx
+8831,1075,1095,20,1,UD6.215,LLVM,Building Interactive C/C++ workflows in Jupyter through clang-repl
+9435,1075,1095,20,2,K.3.601,Railways and Open Transport,Promoting a consistent open source workflow for railway analysis by connecting OSRD and SUMO
+9193,1080,1095,15,1,UA2.114 (Baudoux),CRA in practice,Can security attestations deliver on their promise to simplify due diligence and strengthen open source sustainability?
+9490,1090,1100,10,2,H.2215 (Ferrer),Social Web,Fedi legacy
+7508,1095,1100,5,1,UA2.118 (Henriot),Nix and NixOS,Nix-manipulator: Python library to manipulate Nix code with ease
+8515,1080,1105,25,1,AW1.126,Energy,Sustainable observability: how to reduce data bloat and carbon impact
+8830,1080,1105,25,1,UB5.132,Security,AI Security Monitoring: Detecting Threats Against Production ML Systems
+8992,1080,1105,25,1,UB2.147,Robotics and Simulation,AutoAPMS: Lightweight and versatile integration of behavior trees into the ROS 2 ecosystem
+9031,1085,1105,20,2,K.3.401,Collaboration and content management,Building a student wiki at MFF Charles University
+7362,1090,1105,15,1,K.4.601,Bioinformatics & Computational Biology,Debian Med beyond COVID-19: how a Debian Blend gained momentum
+7668,1100,1105,5,1,UA2.118 (Henriot),Nix and NixOS,Nix Forge - become a Nix smith over the weekend
+9699,630,1110,480,1,UA4.218,Workshops,RVPC RISC-V retro computer Soldering workshop
+8037,1080,1110,30,1,UA2.220 (Guillissen),Python,"Building a sovereign digital workplace with the help of Python, an example of the french administration"
+8689,1080,1110,30,1,UB4.132,FOSS on Mobile,The Linux Phone App Ecosystem (2026)
+8980,1080,1110,30,2,H.1308 (Rolin),eBPF,"eBPF Observability on RISC: What Works, What Breaks, and How to Test It"
+9286,1080,1110,30,1,H.2213,Virtualization and Cloud Infrastructure,GPU Virtualization with MIG: Multi-Tenant Isolation for AI Inference Workloads
+7650,1095,1110,15,1,H.1309 (Van Rijn),Browser and web platform,BugHog: Automated Browser Bug Bisection On Steroids
+9339,1095,1110,15,2,UA2.114 (Baudoux),CRA in practice,CRA-ppy data: We need better open data for CRA compliance
+9535,1100,1110,10,2,H.2215 (Ferrer),Social Web,Mobilizon - share events on the fediverse
+8162,1080,1115,35,1,H.2214,RISC-V,Mainline Support for OrangePi RISC-V Boards
+7421,1095,1115,20,1,UB2.252A (Lameere),Databases,LSM vs. B‑Tree: RocksDB and WiredTiger for Cloud‑Native Distributed Databases
+8592,1095,1115,20,1,UD2.120 (Chavanne),AI Plumbers,Review of kernel and user-space Neural Processing Unit (NPU) chips support on Linux
+8765,1095,1115,20,2,K.3.201,"BSD, illumos, bhyve, OpenZFS",Browsing Git repositories with gotwebd
+9491,1095,1115,20,1,H.1302 (Depage),Network,Making Tunnels So Light They Might Actually Float Away with Nftables
+7945,1090,1120,30,1,K.4.201,Modern Email,BadSMTP – the reliably unreliable mail server
+8354,1095,1120,25,1,K.3.601,Railways and Open Transport,Automated short-term train planning in OSRD: from POC to production
+8069,1100,1120,20,1,UD6.215,LLVM,(clang-)Tidying up includes in systemd
+8185,1110,1120,10,1,K.4.601,Bioinformatics & Computational Biology,Datavzrd: Rapid programming- and maintenance-free interactive visualization and communication of tabular data
+7094,1110,1125,15,1,H.1309 (Van Rijn),Browser and web platform,Midori Browser: a free and open-source privacy ecosystem.
+9201,1110,1125,15,2,UA2.118 (Henriot),Nix and NixOS,Conference video streaming with the help of NixOS
+6919,1080,1130,50,1,K.1.105 (La Fontaine),Main Track (K-building),"Code, Compliance, and Confusion: Open Source in Safety-Critical Products"
+7381,1080,1130,50,1,Janson,Main Track,The Big FOSDEM Quiz of the Year
+8730,1080,1130,50,2,UB5.230,Legal & Policy,Let's end open source together with this one simple trick
+9243,1100,1130,30,2,UD2.218A,Funding the FOSS Ecosystem,Accelerating the open source flywheel in Europe with private sector & VC funding
+9838,1080,1135,55,2,H.3244,BOF/Unconference,Passbolt Community BOF
+9991,1080,1135,55,1,H.3242,BOF/Unconference,PenPot + KDE - Developing a Distributed Design System Sharing
+10023,1085,1135,50,4,UB4.136,Software Defined Storage,Lightning talks
+7357,1100,1135,35,1,H.1301 (Cornil),Geospatial,OSM2World: 3D rendering OpenStreetMap data
+7447,1110,1135,25,2,UB5.132,Security,Zero Trust in Action: Architecting Secure Systems Beyond Perimeters
+8442,1110,1135,25,4,UA2.114 (Baudoux),CRA in practice,Panel: Why is the CRA worth a FOSS maintainer’s attention?
+8599,1110,1135,25,1,UB2.147,Robotics and Simulation,PlotJuggler: the log visualization tool loved by roboticists
+8986,1110,1135,25,1,K.3.401,Collaboration and content management,Building a TODO app on top of Forgejo
+9424,1110,1135,25,1,AW1.126,Energy,"Energy-Aware E-Paper Driving: Open Waveforms for Sustainable, Low-Power Displays"
+7988,1110,1140,30,1,H.1308 (Rolin),eBPF,BPF Tokens in Linux Distributions: A Path to Safe User-Space eBPF
+8262,1110,1140,30,1,UB4.132,FOSS on Mobile,Snapdragon 8 Gen 3 Mainline: From Day-1 Patches to Product Reality
+8283,1110,1140,30,1,H.2215 (Ferrer),Social Web,Emissary and the Fediverse
+9213,1110,1140,30,2,H.2213,Virtualization and Cloud Infrastructure,"MBEC, SLAT, and HyperDbg: Hypervisor-Based Kernel- and User-Mode Debugging"
+9704,1110,1140,30,1,UA2.220 (Guillissen),Python,Lightning Talks
+7676,1120,1140,20,1,K.3.201,"BSD, illumos, bhyve, OpenZFS",Securing your network with OpenBSD
+8640,1120,1140,20,1,UD2.120 (Chavanne),AI Plumbers,TT-Boltz: Drug Discovery on Tenstorrent Hardware
+9007,1120,1140,20,1,H.1302 (Depage),Network,Automating BGP peerings in the dn42 environment
+9470,1120,1140,20,1,K.3.601,Railways and Open Transport,HackerTrain: the first real (and distributed) train trip from N places on M routes to Brussels
+9492,1120,1140,20,1,UB2.252A (Lameere),Databases,How to Prevent Your AI from Returning Garbage: It Starts and Ends with Data Engineering
+9769,1120,1140,20,5,K.4.601,Bioinformatics & Computational Biology,Lightning Talks
+8613,1125,1140,15,1,UA2.118 (Henriot),Nix and NixOS,Tips and Tricks to Fix Your Nix
+9593,1125,1140,15,2,UD6.215,LLVM,Zero-sysroot hermetic LLVM cross-compilation using Bazel
+10003,1125,1140,15,1,H.1309 (Van Rijn),Browser and web platform,The Cyber Resilience Act and web browsers
+9797,1130,1140,10,6,UB5.230,Legal & Policy,Closing of to the Legal & Policy Issues DevRoom

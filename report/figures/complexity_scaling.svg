@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="440" viewBox="0 0 1040 440">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="520.0" y="30" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1F4E79">Empirical Runtime Scaling: O(n log n) vs O(n^2)</text>
+<text x="520.0" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#555555">Compiled with g++ -std=c++17 -O2 | n = 500 .. 20,000 | base_seed = 20261219</text>
+<rect x="72.00" y="78.00" width="437.00" height="290.00" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+<text x="290.50" y="68.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#222222">Uniform Instances (avg 5 runs)</text>
+<line x1="72.00" y1="368.00" x2="509.00" y2="368.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="64.00" y="372.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0.0</text>
+<line x1="72.00" y1="310.00" x2="509.00" y2="310.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="64.00" y="314.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0.9</text>
+<line x1="72.00" y1="252.00" x2="509.00" y2="252.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="64.00" y="256.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">1.8</text>
+<line x1="72.00" y1="194.00" x2="509.00" y2="194.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="64.00" y="198.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">2.7</text>
+<line x1="72.00" y1="136.00" x2="509.00" y2="136.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="64.00" y="140.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">3.6</text>
+<line x1="72.00" y1="78.00" x2="509.00" y2="78.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="64.00" y="82.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">4.5</text>
+<line x1="72.00" y1="78.00" x2="72.00" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="72.00" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0</text>
+<line x1="181.25" y1="78.00" x2="181.25" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="181.25" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">5000</text>
+<line x1="290.50" y1="78.00" x2="290.50" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="290.50" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">10000</text>
+<line x1="399.75" y1="78.00" x2="399.75" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="399.75" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">15000</text>
+<line x1="509.00" y1="78.00" x2="509.00" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="509.00" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">20000</text>
+<text x="290.50" y="406.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">n (number of intervals)</text>
+<polyline fill="none" stroke="#C0392B" stroke-width="2.4" points="82.92,366.53 93.85,364.62 115.70,356.77 181.25,332.14 290.50,288.89 509.00,120.04"/>
+<rect x="79.42" y="363.03" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="90.35" y="361.12" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="112.20" y="353.27" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="177.75" y="328.64" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="287.00" y="285.39" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="505.50" y="116.54" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<polyline fill="none" stroke="#1F77B4" stroke-width="2.4" points="82.92,366.18 93.85,363.88 115.70,355.40 181.25,333.97 290.50,301.40 509.00,217.57"/>
+<circle cx="82.92" cy="366.18" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="93.85" cy="363.88" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="115.70" cy="355.40" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="181.25" cy="333.97" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="290.50" cy="301.40" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="509.00" cy="217.57" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<polyline fill="none" stroke="#2CA02C" stroke-width="2.4" points="82.92,366.81 93.85,365.65 115.70,361.50 181.25,350.14 290.50,330.08 509.00,279.56"/>
+<polygon points="82.92,362.31 87.42,366.81 82.92,371.31 78.42,366.81" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="93.85,361.15 98.35,365.65 93.85,370.15 89.35,365.65" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="115.70,357.00 120.20,361.50 115.70,366.00 111.20,361.50" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="181.25,345.64 185.75,350.14 181.25,354.64 176.75,350.14" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="290.50,325.58 295.00,330.08 290.50,334.58 286.00,330.08" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="509.00,275.06 513.50,279.56 509.00,284.06 504.50,279.56" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<rect x="573.00" y="78.00" width="437.00" height="290.00" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+<text x="791.50" y="68.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#222222">Nested Worst-Case (every pair overlaps)</text>
+<line x1="573.00" y1="368.00" x2="1010.00" y2="368.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="565.00" y="372.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0.0</text>
+<line x1="573.00" y1="310.00" x2="1010.00" y2="310.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="565.00" y="314.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">12.0</text>
+<line x1="573.00" y1="252.00" x2="1010.00" y2="252.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="565.00" y="256.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">24.0</text>
+<line x1="573.00" y1="194.00" x2="1010.00" y2="194.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="565.00" y="198.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">36.0</text>
+<line x1="573.00" y1="136.00" x2="1010.00" y2="136.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="565.00" y="140.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">48.0</text>
+<line x1="573.00" y1="78.00" x2="1010.00" y2="78.00" stroke="#E2E2E2" stroke-width="1"/>
+<text x="565.00" y="82.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">60.0</text>
+<line x1="573.00" y1="78.00" x2="573.00" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="573.00" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0</text>
+<line x1="682.25" y1="78.00" x2="682.25" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="682.25" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">5000</text>
+<line x1="791.50" y1="78.00" x2="791.50" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="791.50" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">10000</text>
+<line x1="900.75" y1="78.00" x2="900.75" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="900.75" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">15000</text>
+<line x1="1010.00" y1="78.00" x2="1010.00" y2="368.00" stroke="#ECECEC" stroke-width="1"/>
+<text x="1010.00" y="386.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">20000</text>
+<text x="791.50" y="406.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">n (number of intervals)</text>
+<polyline fill="none" stroke="#C0392B" stroke-width="2.4" points="583.92,367.82 594.85,367.20 616.70,364.66 682.25,348.35 791.50,307.51 1010.00,136.58"/>
+<rect x="580.42" y="364.32" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="591.35" y="363.70" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="613.20" y="361.16" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="678.75" y="344.85" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="788.00" y="304.01" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<rect x="1006.50" y="133.08" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<polyline fill="none" stroke="#1F77B4" stroke-width="2.4" points="583.92,367.97 594.85,367.93 616.70,367.70 682.25,367.28 791.50,366.61 1010.00,365.25"/>
+<circle cx="583.92" cy="367.97" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="594.85" cy="367.93" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="616.70" cy="367.70" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="682.25" cy="367.28" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="791.50" cy="366.61" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<circle cx="1010.00" cy="365.25" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<polyline fill="none" stroke="#2CA02C" stroke-width="2.4" points="583.92,367.98 594.85,367.96 616.70,367.78 682.25,367.38 791.50,367.27 1010.00,366.52"/>
+<polygon points="583.92,363.48 588.42,367.98 583.92,372.48 579.42,367.98" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="594.85,363.46 599.35,367.96 594.85,372.46 590.35,367.96" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="616.70,363.28 621.20,367.78 616.70,372.28 612.20,367.78" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="682.25,362.88 686.75,367.38 682.25,371.88 677.75,367.38" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="791.50,362.77 796.00,367.27 791.50,371.77 787.00,367.27" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<polygon points="1010.00,362.02 1014.50,366.52 1010.00,371.02 1005.50,366.52" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<text x="20" y="223.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#333333" transform="rotate(-90 20 223.00)">Runtime (ms)</text>
+<line x1="310.0" y1="418.0" x2="336.0" y2="418.0" stroke="#C0392B" stroke-width="2.4"/>
+<rect x="319.50" y="414.50" width="7.00" height="7.00" fill="#C0392B" stroke="#fff" stroke-width="0.9"/>
+<text x="343.0" y="422.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#222222">DP O(n^2)</text>
+<line x1="465.0" y1="418.0" x2="491.0" y2="418.0" stroke="#1F77B4" stroke-width="2.4"/>
+<circle cx="478.00" cy="418.00" r="3.5" fill="#1F77B4" stroke="#fff" stroke-width="0.9"/>
+<text x="498.0" y="422.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#222222">DP O(n log n)</text>
+<line x1="620.0" y1="418.0" x2="646.0" y2="418.0" stroke="#2CA02C" stroke-width="2.4"/>
+<polygon points="633.00,413.50 637.50,418.00 633.00,422.50 628.50,418.00" fill="#2CA02C" stroke="#fff" stroke-width="0.9"/>
+<text x="653.0" y="422.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#222222">Greedy O(n log n)</text>
+</svg>

@@ -1,0 +1,191 @@
+FOSDEM 2026 Day-1 Real Schedule Comparison (n=553 events)
+
+=== Scenario: unweighted_count (n=553) ===
+  [Weighted_DP_OPT] count=52, total_weight=52
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=1] (Janson) Welcome to FOSDEM 2026
+    - id=9746 [10:30-10:35, dur=5m, spk=2, w=1] (H.2214) Welcome to the FOSDEM 2026 RISC-V DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=1] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=1] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=9600 [11:00-11:20, dur=20m, spk=1, w=1] (UA2.118 (Henriot)) Reducing container images size with eBPF & Podman
+    - id=8814 [11:20-11:40, dur=20m, spk=2, w=1] (H.1302 (Depage)) Modern Network Protocols — What’s Next for Firefox and the Web?
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=1] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    - id=9299 [12:20-12:25, dur=5m, spk=1, w=1] (UB2.147) Benchmarking platform for robot localization systems
+    - id=9338 [12:25-12:30, dur=5m, spk=1, w=1] (UB2.147) rosidlcpp: A Journey Through ROS2 Build Time Optimization
+    - id=9749 [12:30-12:50, dur=20m, spk=1, w=1] (UA2.118 (Henriot)) Containerization, the future
+    - id=9345 [12:50-13:00, dur=10m, spk=1, w=1] (H.2215 (Ferrer)) tags.pub - following hashtags globally
+    - id=9342 [13:00-13:10, dur=10m, spk=1, w=1] (K.3.201) PURL: From FOSDEM 2018 to international standard
+    - id=8434 [13:10-13:15, dur=5m, spk=1, w=1] (UB2.252A (Lameere)) Real-Time AI Powered by RonDB
+    - id=9185 [13:15-13:20, dur=5m, spk=3, w=1] (UB2.252A (Lameere)) DuckDB in the Cloud: A Simple, Powerful SQL Engine for Your Lakehouse
+    - id=9523 [13:20-13:25, dur=5m, spk=1, w=1] (UB2.252A (Lameere)) Cube, dbt and Grafana: the OSS stack that blends Data Analytics with Observability data
+    - id=8346 [13:25-13:30, dur=5m, spk=1, w=1] (UB2.252A (Lameere)) Data on Kubernetes / stateless storage
+    - id=7876 [13:35-13:45, dur=10m, spk=1, w=1] (H.1301 (Cornil)) Keeping Spatial Scripting Sane
+    - id=7803 [13:45-13:55, dur=10m, spk=1, w=1] (H.1301 (Cornil)) A crowd-sourced open data site for memorial benches!
+    - id=8729 [13:55-14:05, dur=10m, spk=1, w=1] (H.1301 (Cornil)) BIMS: An Open-Source Platform for Biodiversity Data and Decision-Making
+    - id=7722 [14:05-14:15, dur=10m, spk=1, w=1] (H.1301 (Cornil)) Lessons from teaching 100+ beginners to use the OpenStreetMap
+    - id=9766 [14:30-14:35, dur=5m, spk=8, w=1] (K.3.601) Welcome to the Railways and Open Transport Devroom
+    - id=9234 [14:35-14:45, dur=10m, spk=1, w=1] (UB4.132) Bringing OpenHarmony to Phones: Lessons from the Oniro Porting Effort
+    ... (27 more events omitted)
+  [Greedy_MaxWeight] count=52, total_weight=52
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=1] (Janson) Welcome to FOSDEM 2026
+    - id=9746 [10:30-10:35, dur=5m, spk=2, w=1] (H.2214) Welcome to the FOSDEM 2026 RISC-V DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=1] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=1] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=9600 [11:00-11:20, dur=20m, spk=1, w=1] (UA2.118 (Henriot)) Reducing container images size with eBPF & Podman
+    - id=8814 [11:20-11:40, dur=20m, spk=2, w=1] (H.1302 (Depage)) Modern Network Protocols — What’s Next for Firefox and the Web?
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=1] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    - id=9299 [12:20-12:25, dur=5m, spk=1, w=1] (UB2.147) Benchmarking platform for robot localization systems
+    - id=9338 [12:25-12:30, dur=5m, spk=1, w=1] (UB2.147) rosidlcpp: A Journey Through ROS2 Build Time Optimization
+    - id=9749 [12:30-12:50, dur=20m, spk=1, w=1] (UA2.118 (Henriot)) Containerization, the future
+    - id=9345 [12:50-13:00, dur=10m, spk=1, w=1] (H.2215 (Ferrer)) tags.pub - following hashtags globally
+    - id=9342 [13:00-13:10, dur=10m, spk=1, w=1] (K.3.201) PURL: From FOSDEM 2018 to international standard
+    ... (37 more events omitted)
+  [Greedy_EFT] count=52, total_weight=52
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=1] (Janson) Welcome to FOSDEM 2026
+    - id=9746 [10:30-10:35, dur=5m, spk=2, w=1] (H.2214) Welcome to the FOSDEM 2026 RISC-V DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=1] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=1] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=9600 [11:00-11:20, dur=20m, spk=1, w=1] (UA2.118 (Henriot)) Reducing container images size with eBPF & Podman
+    - id=8814 [11:20-11:40, dur=20m, spk=2, w=1] (H.1302 (Depage)) Modern Network Protocols — What’s Next for Firefox and the Web?
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=1] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    ... (42 more events omitted)
+  [GREEDY_alpha_0.5] count=52, total_weight=52
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=1] (Janson) Welcome to FOSDEM 2026
+    - id=9746 [10:30-10:35, dur=5m, spk=2, w=1] (H.2214) Welcome to the FOSDEM 2026 RISC-V DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=1] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=1] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=9120 [11:00-11:20, dur=20m, spk=1, w=1] (UD2.120 (Chavanne)) API Remoting for llama.cpp: Near-Native GPU Speed in macOS Containers
+    - id=8814 [11:20-11:40, dur=20m, spk=2, w=1] (H.1302 (Depage)) Modern Network Protocols — What’s Next for Firefox and the Web?
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=1] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    ... (42 more events omitted)
+
+=== Scenario: weight_duration_min (n=553) ===
+  [Weighted_DP_OPT] count=19, total_weight=560
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=20] (Janson) Welcome to FOSDEM 2026
+    - id=7886 [10:00-10:50, dur=50m, spk=1, w=50] (Janson) FOSS in times of war, scarcity and (adversarial) AI
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=10] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=8189 [11:00-11:30, dur=30m, spk=2, w=30] (H.2213) Full disk encryption for Confidential Computing guests
+    - id=9044 [11:30-12:15, dur=45m, spk=2, w=45] (AW1.120) Universal Software Maturity Indicators and Government OS Readiness
+    - id=8013 [12:15-13:45, dur=90m, spk=1, w=90] (UD6.203) Smart gadget making with MicroBlocks
+    - id=8003 [13:45-14:15, dur=30m, spk=2, w=30] (H.1308 (Rolin)) Lightweight XDP Profiling
+    - id=8314 [14:15-14:45, dur=30m, spk=1, w=30] (H.1308 (Rolin)) XDP Virtual Server: An eBPF Load Balancer library
+    - id=7583 [14:45-15:15, dur=30m, spk=1, w=30] (H.1308 (Rolin)) A Unified I/O Monitoring Framework Using eBPF
+    - id=8550 [15:15-15:45, dur=30m, spk=1, w=30] (H.1308 (Rolin)) String kfuncs - simplifying string handling in eBPF programs
+    - id=8603 [15:45-16:05, dur=20m, spk=2, w=20] (H.1302 (Depage)) OpenPERouter: Turning Your Kubernetes Nodes into a Provide Edge Router
+    - id=8990 [16:05-16:25, dur=20m, spk=1, w=20] (UA2.118 (Henriot)) NixOS for Deterministic Distributed-System Benchmarking
+    - id=8315 [16:25-16:30, dur=5m, spk=2, w=5] (UA2.118 (Henriot)) LILA: decentralized reproducible-builds verification for the NixOS ecosystem
+    - id=8479 [16:30-16:55, dur=25m, spk=1, w=25] (UB5.132) The Open-Weight Dilemma: Mitigating AI Cyber Risks Without Killing Open Source
+    - id=7703 [16:55-17:25, dur=30m, spk=2, w=30] (UB4.136) A CSI-Based Tiered Storage Plan: Accelerating Cloud Block Storage with Local Disks
+    - id=8065 [17:25-17:45, dur=20m, spk=1, w=20] (UB2.252A (Lameere)) From Disks to Distributed: Our Journey of Database Evolution in the Cloud
+    - id=9038 [17:45-18:00, dur=15m, spk=1, w=15] (UA2.114 (Baudoux)) First steps towards CRA conformity. A practical introduction to cybersecurity risk management.
+    - id=6919 [18:00-18:50, dur=50m, spk=1, w=50] (K.1.105 (La Fontaine)) Code, Compliance, and Confusion: Open Source in Safety-Critical Products
+    - id=9797 [18:50-19:00, dur=10m, spk=6, w=10] (UB5.230) Closing of to the Legal & Policy Issues DevRoom
+  [Greedy_MaxWeight] count=3, total_weight=530
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=20] (Janson) Welcome to FOSDEM 2026
+    - id=9699 [10:30-18:30, dur=480m, spk=1, w=480] (UA4.218) RVPC RISC-V retro computer Soldering workshop
+    - id=7988 [18:30-19:00, dur=30m, spk=1, w=30] (H.1308 (Rolin)) BPF Tokens in Linux Distributions: A Path to Safe User-Space eBPF
+  [Greedy_EFT] count=52, total_weight=490
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=20] (Janson) Welcome to FOSDEM 2026
+    - id=9746 [10:30-10:35, dur=5m, spk=2, w=5] (H.2214) Welcome to the FOSDEM 2026 RISC-V DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=10] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=10] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=9120 [11:00-11:20, dur=20m, spk=1, w=20] (UD2.120 (Chavanne)) API Remoting for llama.cpp: Near-Native GPU Speed in macOS Containers
+    - id=8814 [11:20-11:40, dur=20m, spk=2, w=20] (H.1302 (Depage)) Modern Network Protocols — What’s Next for Firefox and the Web?
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=20] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=5] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=5] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=5] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    ... (42 more events omitted)
+  [GREEDY_alpha_0.5] count=31, total_weight=550
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=20] (Janson) Welcome to FOSDEM 2026
+    - id=7886 [10:00-10:50, dur=50m, spk=1, w=50] (Janson) FOSS in times of war, scarcity and (adversarial) AI
+    - id=9015 [10:50-11:10, dur=20m, spk=1, w=20] (K.4.601) Latency reduction in Video streaming with Linux’s camera and encoder APIs
+    - id=8879 [11:10-11:30, dur=20m, spk=1, w=20] (K.4.601) WebRTC support in WebKitGTK and WPEWebKit with GStreamer: Current status and plans
+    - id=7784 [11:30-12:00, dur=30m, spk=1, w=30] (UB5.230) The Hidden Layer: Bringing Protocol Governance into Digital Policy
+    - id=7522 [12:00-12:15, dur=15m, spk=1, w=15] (K.4.201) A short story of supporting Microsoft Exchange in Thunderbird
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=5] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    - id=9479 [12:20-12:40, dur=20m, spk=1, w=20] (UB2.252A (Lameere)) Cracking Down the Code: What Really Happens When You Run a SELECT?
+    - id=9464 [12:40-13:00, dur=20m, spk=1, w=20] (K.4.601) Decentralized Public Broadcast with Streamplace
+    - id=9273 [13:00-13:10, dur=10m, spk=1, w=10] (H.2215 (Ferrer)) Increasing Long Term Stability of Relations Between Fediverse Identities using SSI
+    ... (21 more events omitted)
+
+=== Scenario: weight_num_speakers (n=553) ===
+  [Weighted_DP_OPT] count=39, total_weight=97
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=2] (Janson) Welcome to FOSDEM 2026
+    - id=9777 [10:30-10:35, dur=5m, spk=7, w=7] (K.4.201) Introduction to the Modern Email DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=3] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=3] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=7872 [11:00-11:25, dur=25m, spk=3, w=3] (UB5.132) Demystifying Post-Quantum Cryptography: The Hybrid Approach
+    - id=8706 [11:25-11:45, dur=20m, spk=2, w=2] (UD2.120 (Chavanne)) tract - an efficient rust neural network inference engine
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=2] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=8633 [12:15-12:35, dur=20m, spk=4, w=4] (UD2.120 (Chavanne)) Bringing up bare metal ExecuTorch on RISC-V
+    - id=9599 [12:35-12:55, dur=20m, spk=2, w=2] (H.1302 (Depage)) Suricata 8 - shaping the future of network detection and prevention
+    - id=9342 [13:00-13:10, dur=10m, spk=1, w=1] (K.3.201) PURL: From FOSDEM 2018 to international standard
+    - id=8434 [13:10-13:15, dur=5m, spk=1, w=1] (UB2.252A (Lameere)) Real-Time AI Powered by RonDB
+    - id=9185 [13:15-13:20, dur=5m, spk=3, w=3] (UB2.252A (Lameere)) DuckDB in the Cloud: A Simple, Powerful SQL Engine for Your Lakehouse
+    - id=9523 [13:20-13:25, dur=5m, spk=1, w=1] (UB2.252A (Lameere)) Cube, dbt and Grafana: the OSS stack that blends Data Analytics with Observability data
+    - id=8346 [13:25-13:30, dur=5m, spk=1, w=1] (UB2.252A (Lameere)) Data on Kubernetes / stateless storage
+    - id=7876 [13:35-13:45, dur=10m, spk=1, w=1] (H.1301 (Cornil)) Keeping Spatial Scripting Sane
+    - id=7803 [13:45-13:55, dur=10m, spk=1, w=1] (H.1301 (Cornil)) A crowd-sourced open data site for memorial benches!
+    - id=9916 [14:00-14:10, dur=10m, spk=3, w=3] (UD2.208 (Decroly)) Welcome to the Tool The Docs dev room
+    - id=8341 [14:10-14:20, dur=10m, spk=1, w=1] (UB4.132) Introducing Cardinal: a different approach of open source maps app
+    - id=9766 [14:30-14:35, dur=5m, spk=8, w=8] (K.3.601) Welcome to the Railways and Open Transport Devroom
+    - id=9234 [14:35-14:45, dur=10m, spk=1, w=1] (UB4.132) Bringing OpenHarmony to Phones: Lessons from the Oniro Porting Effort
+    - id=9064 [14:50-15:00, dur=10m, spk=1, w=1] (UB4.132) Collabora Office Can Finally Run on Mobile Linux
+    - id=9713 [15:00-15:05, dur=5m, spk=3, w=3] (UA2.118 (Henriot)) Nix and NixOS devroom opening
+    - id=9691 [15:10-15:15, dur=5m, spk=1, w=1] (UD2.120 (Chavanne)) Running tinygrad and ggml on microcontroller NPUs
+    ... (14 more events omitted)
+  [Greedy_MaxWeight] count=32, total_weight=91
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=2] (Janson) Welcome to FOSDEM 2026
+    - id=9777 [10:30-10:35, dur=5m, spk=7, w=7] (K.4.201) Introduction to the Modern Email DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=3] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=3] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=7872 [11:00-11:25, dur=25m, spk=3, w=3] (UB5.132) Demystifying Post-Quantum Cryptography: The Hybrid Approach
+    - id=8706 [11:25-11:45, dur=20m, spk=2, w=2] (UD2.120 (Chavanne)) tract - an efficient rust neural network inference engine
+    - id=9366 [11:50-12:10, dur=20m, spk=3, w=3] (UD2.120 (Chavanne)) Beyond TinyML: Balance inference accuracy and latency on MCUs
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    - id=9299 [12:20-12:25, dur=5m, spk=1, w=1] (UB2.147) Benchmarking platform for robot localization systems
+    - id=9338 [12:25-12:30, dur=5m, spk=1, w=1] (UB2.147) rosidlcpp: A Journey Through ROS2 Build Time Optimization
+    - id=9780 [12:30-13:30, dur=60m, spk=7, w=7] (UD2.218A) Funding Lessons Learned Panel
+    - id=7625 [13:40-13:55, dur=15m, spk=2, w=2] (AW1.126) Rust Meets the Grid: Building OpenLEADR-rs for Real-World Demand Response
+    - id=9916 [14:00-14:10, dur=10m, spk=3, w=3] (UD2.208 (Decroly)) Welcome to the Tool The Docs dev room
+    - id=8341 [14:10-14:20, dur=10m, spk=1, w=1] (UB4.132) Introducing Cardinal: a different approach of open source maps app
+    ... (17 more events omitted)
+  [Greedy_EFT] count=52, total_weight=84
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=2] (Janson) Welcome to FOSDEM 2026
+    - id=9777 [10:30-10:35, dur=5m, spk=7, w=7] (K.4.201) Introduction to the Modern Email DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=3] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=3] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=9120 [11:00-11:20, dur=20m, spk=1, w=1] (UD2.120 (Chavanne)) API Remoting for llama.cpp: Near-Native GPU Speed in macOS Containers
+    - id=8814 [11:20-11:40, dur=20m, spk=2, w=2] (H.1302 (Depage)) Modern Network Protocols — What’s Next for Firefox and the Web?
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=2] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    ... (42 more events omitted)
+  [GREEDY_alpha_0.5] count=43, total_weight=89
+    - id=8376 [09:30-09:50, dur=20m, spk=2, w=2] (Janson) Welcome to FOSDEM 2026
+    - id=9777 [10:30-10:35, dur=5m, spk=7, w=7] (K.4.201) Introduction to the Modern Email DevRoom
+    - id=9998 [10:35-10:45, dur=10m, spk=3, w=3] (H.1309 (Van Rijn)) Kick off browser and web platform devroom
+    - id=9229 [10:50-11:00, dur=10m, spk=3, w=3] (UA2.118 (Henriot)) Introducing the Kubernetes Checkpoint Restore Working Group
+    - id=7872 [11:00-11:25, dur=25m, spk=3, w=3] (UB5.132) Demystifying Post-Quantum Cryptography: The Hybrid Approach
+    - id=8706 [11:25-11:45, dur=20m, spk=2, w=2] (UD2.120 (Chavanne)) tract - an efficient rust neural network inference engine
+    - id=9417 [11:45-12:05, dur=20m, spk=2, w=2] (H.1302 (Depage)) Harnessing Hardware for High-Performance Traffic Management in FD.io/VPP
+    - id=9332 [12:05-12:10, dur=5m, spk=1, w=1] (UB2.147) Apptainer: Easy Containerization for Robotics
+    - id=7955 [12:10-12:15, dur=5m, spk=1, w=1] (UB2.147) Just1 - An Open-Source Autonomous Mecanum Wheel Robot
+    - id=9184 [12:15-12:20, dur=5m, spk=1, w=1] (UB2.147) Modernizing ROS 2 Skills: Hacking and Orchestrating Cloud Brains, Physical Sensors, and the Network
+    ... (33 more events omitted)

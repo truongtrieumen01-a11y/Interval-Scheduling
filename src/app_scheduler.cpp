@@ -1,11 +1,12 @@
 // src/app_scheduler.cpp
-// Compile: g++ -O2 -std=c++17 src/app_scheduler.cpp -o app_scheduler
-// Run:     ./app_scheduler
+// Compile: g++ -std=c++17 -O2 -Wall -Wextra src/app_scheduler.cpp -o build/app_scheduler.exe
+// Run:     .\build\app_scheduler.exe
 #include <algorithm>
 #include <cstdint>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
+#include <limits>
 #include <sstream>
 #include <string>
 #include <vector>
@@ -16,12 +17,16 @@ struct Event {
     int64_t finish;
     int64_t duration;
     int64_t speakers;
+    std::string room;
+    std::string track;
+    std::string title;
     int64_t weight;
 };
 
 struct Result {
     int count = 0;
     int64_t total_weight = 0;
+    std::vector<Event> chosen;
 };
 
 // Simple CSV splitter handling quoted commas (for title/room/track)
@@ -53,7 +58,29 @@ static inline bool overlaps(const Event& a, const Event& b) {
     return a.start < b.finish && b.start < a.finish;
 }
 
-// Greedy by custom ordering (no preemption)
+// Earliest Finish Time (EFT) Greedy in O(n log n):
+// Because events are sorted by nondecreasing finish time, a candidate event
+// conflicts with the already-accepted prefix iff e.start < last_finish.
+Result greedy_eft_nlogn(std::vector<Event> evs) {
+    std::sort(evs.begin(), evs.end(), [](const Event& a, const Event& b) {
+        if (a.finish != b.finish) return a.finish < b.finish;
+        return a.weight > b.weight;
+    });
+    std::vector<Event> chosen;
+    int64_t last_finish = std::numeric_limits<int64_t>::min();
+    int64_t total_w = 0;
+    for (const auto& e : evs) {
+        if (e.start >= last_finish) {
+            chosen.push_back(e);
+            last_finish = e.finish;
+            total_w += e.weight;
+        }
+    }
+    return {static_cast<int>(chosen.size()), total_w, std::move(chosen)};
+}
+
+// General non-preemptive greedy by custom ordering (Max-Weight, Max-Density):
+// Checks against all chosen items since order is not monotonic in time -> O(n^2).
 template <typename Comp>
 Result greedy_non_preemptive(std::vector<Event> evs, Comp comp) {
     std::sort(evs.begin(), evs.end(), comp);
@@ -69,10 +96,13 @@ Result greedy_non_preemptive(std::vector<Event> evs, Comp comp) {
             total_w += e.weight;
         }
     }
-    return {static_cast<int>(chosen.size()), total_w};
+    std::sort(chosen.begin(), chosen.end(), [](const Event& a, const Event& b) {
+        return a.start < b.start;
+    });
+    return {static_cast<int>(chosen.size()), total_w, std::move(chosen)};
 }
 
-// Erlebach-Spieksma GREEDY_{0.5} (with preemption)
+// Erlebach-Spieksma GREEDY_{0.5} (with preemption, O(n^2) scan over accepted set)
 Result greedy_alpha_half(std::vector<Event> evs) {
     std::sort(evs.begin(), evs.end(), [](const Event& a, const Event& b) {
         if (a.finish != b.finish) return a.finish < b.finish;
@@ -98,12 +128,12 @@ Result greedy_alpha_half(std::vector<Event> evs) {
     }
     int64_t total_w = 0;
     for (const auto& e : accepted) total_w += e.weight;
-    return {static_cast<int>(accepted.size()), total_w};
+    return {static_cast<int>(accepted.size()), total_w, std::move(accepted)};
 }
 
-// Exact Weighted Interval Scheduling DP O(n log n) + traceback
+// Exact Weighted Interval Scheduling DP O(n log n) + full traceback
 Result weighted_dp(std::vector<Event> evs) {
-    if (evs.empty()) return {0, 0};
+    if (evs.empty()) return {0, 0, {}};
     std::sort(evs.begin(), evs.end(), [](const Event& a, const Event& b) {
         return a.finish < b.finish;
     });
@@ -128,20 +158,44 @@ Result weighted_dp(std::vector<Event> evs) {
             dp[i] = dp[i - 1];
         }
     }
-    // Traceback count
-    int cnt = 0, i = n;
+    std::vector<Event> chosen;
+    int i = n;
     while (i > 0) {
-        if (take[i]) { ++cnt; i = prev[i]; }
-        else { --i; }
+        if (take[i]) {
+            chosen.push_back(evs[i - 1]);
+            i = prev[i];
+        } else {
+            --i;
+        }
     }
-    return {cnt, dp[n]};
+    std::reverse(chosen.begin(), chosen.end());
+    return {static_cast<int>(chosen.size()), dp[n], std::move(chosen)};
 }
 
-void run_scenario(const std::string& name, std::vector<Event> evs, std::ofstream& csv) {
-    auto r_eft = greedy_non_preemptive(evs, [](const Event& a, const Event& b) {
-        if (a.finish != b.finish) return a.finish < b.finish;
-        return a.weight > b.weight;
-    });
+static std::string fmt_hhmm(int64_t minutes) {
+    std::ostringstream oss;
+    oss << std::setw(2) << std::setfill('0') << (minutes / 60) << ":"
+        << std::setw(2) << std::setfill('0') << (minutes % 60);
+    return oss.str();
+}
+
+void write_selected_detail(std::ofstream& detail, const std::string& label, const Result& r, size_t max_rows) {
+    detail << "  [" << label << "] count=" << r.count << ", total_weight=" << r.total_weight << "\n";
+    size_t limit = std::min(max_rows, r.chosen.size());
+    for (size_t idx = 0; idx < limit; ++idx) {
+        const auto& e = r.chosen[idx];
+        detail << "    - id=" << e.id
+               << " [" << fmt_hhmm(e.start) << "-" << fmt_hhmm(e.finish)
+               << ", dur=" << e.duration << "m, spk=" << e.speakers
+               << ", w=" << e.weight << "] (" << e.room << ") " << e.title << "\n";
+    }
+    if (r.chosen.size() > limit) {
+        detail << "    ... (" << (r.chosen.size() - limit) << " more events omitted)\n";
+    }
+}
+
+void run_scenario(const std::string& name, std::vector<Event> evs, std::ofstream& csv, std::ofstream& detail) {
+    auto r_eft = greedy_eft_nlogn(evs);
     auto r_maxw = greedy_non_preemptive(evs, [](const Event& a, const Event& b) {
         if (a.weight != b.weight) return a.weight > b.weight;
         return a.finish < b.finish;
@@ -173,6 +227,12 @@ void run_scenario(const std::string& name, std::vector<Event> evs, std::ofstream
     print_row("Greedy_MaxDensity", r_dens);
     print_row("GREEDY_alpha_0.5", r_g05);
     print_row("Weighted_DP_OPT", r_dp);
+
+    detail << "\n=== Scenario: " << name << " (n=" << evs.size() << ") ===\n";
+    write_selected_detail(detail, "Weighted_DP_OPT", r_dp, 25);
+    write_selected_detail(detail, "Greedy_MaxWeight", r_maxw, 15);
+    write_selected_detail(detail, "Greedy_EFT", r_eft, 10);
+    write_selected_detail(detail, "GREEDY_alpha_0.5", r_g05, 10);
 }
 
 int main() {
@@ -188,30 +248,35 @@ int main() {
     while (std::getline(fin, line)) {
         if (line.empty()) continue;
         auto cols = parse_csv_line(line);
-        if (cols.size() < 5) continue;
+        if (cols.size() < 8) continue;
         base.push_back({cols[0], std::stoll(cols[1]), std::stoll(cols[2]),
-                        std::stoll(cols[3]), std::stoll(cols[4]), 1});
+                        std::stoll(cols[3]), std::stoll(cols[4]),
+                        cols[5], cols[6], cols[7], 1});
     }
 
     std::ofstream out("data/app_results.csv");
     out << "scenario,algorithm,selected_count,total_weight,gap_vs_opt\n";
 
+    std::ofstream detail("data/app_fosdem_selected_summary.txt");
+    detail << "FOSDEM 2026 Day-1 Real Schedule Comparison (n=" << base.size() << " events)\n";
+
     // Scenario 0: Unweighted (w = 1)
     auto s0 = base;
     for (auto& e : s0) e.weight = 1;
-    run_scenario("unweighted_count", s0, out);
+    run_scenario("unweighted_count", s0, out, detail);
 
     // Scenario 1: Weighted by real talk duration (minutes)
     auto s1 = base;
     for (auto& e : s1) e.weight = e.duration;
-    run_scenario("weight_duration_min", s1, out);
+    run_scenario("weight_duration_min", s1, out, detail);
 
     // Scenario 2: Weighted by real number of speakers
     auto s2 = base;
     for (auto& e : s2) e.weight = e.speakers;
-    run_scenario("weight_num_speakers", s2, out);
+    run_scenario("weight_num_speakers", s2, out, detail);
 
     out.close();
-    std::cout << "\nSaved data/app_results.csv\n";
+    detail.close();
+    std::cout << "\nSaved data/app_results.csv and data/app_fosdem_selected_summary.txt\n";
     return 0;
 }

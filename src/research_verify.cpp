@@ -1,6 +1,9 @@
 // src/research_verify.cpp
-// Compile: g++ -O2 -std=c++17 src/research_verify.cpp -o research_verify
-// Run:     ./research_verify
+// Compile: g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/research_verify.cpp -o build/research_verify.exe
+// Run:     .\build\research_verify.exe
+#include "algorithms.hpp"
+#include "generator.hpp"
+
 #include <algorithm>
 #include <cmath>
 #include <cstdint>
@@ -12,7 +15,7 @@
 #include <string>
 #include <vector>
 
-struct Interval {
+struct JobInterval {
     int id;
     int job_id;     // For WIS (1 interval/job), job_id == id
     int64_t start;
@@ -20,13 +23,13 @@ struct Interval {
     int64_t weight;
 };
 
-static inline bool overlaps(const Interval& a, const Interval& b) {
+static inline bool overlaps(const JobInterval& a, const JobInterval& b) {
     // Half-open [start, finish): touching endpoints are compatible (f_j <= s_i)
     return a.start < b.finish && b.start < a.finish;
 }
 
-// ---------- 1. Generator (3 regimes matching Week 1 design) ----------
-std::vector<Interval> generate_instances(
+// ---------- 1. Research-specific Generator (lognormal/spike stress profile) ----------
+std::vector<JobInterval> generate_instances(
     int num_jobs, int k_per_job, bool unit_weight,
     const std::string& regime, std::mt19937_64& rng) {
 
@@ -39,7 +42,7 @@ std::vector<Interval> generate_instances(
     std::lognormal_distribution<double> lt_dur(2.8, 1.15);
 
     const int64_t centers[3] = {150, 500, 850};
-    std::vector<Interval> out;
+    std::vector<JobInterval> out;
     out.reserve(static_cast<size_t>(num_jobs * k_per_job));
 
     int id = 0;
@@ -68,16 +71,18 @@ std::vector<Interval> generate_instances(
     return out;
 }
 
-// ---------- 2. Erlebach & Spieksma GREEDY_alpha (single machine m = 1) ----------
-// Exact integer check for alpha = num/den (e.g., 1/2 -> 2 * conflict_w <= w_i)
-int64_t greedy_alpha_m1(std::vector<Interval> items, int64_t alpha_num, int64_t alpha_den) {
-    std::sort(items.begin(), items.end(), [](const Interval& a, const Interval& b) {
+// ---------- 2. Erlebach & Spieksma (2003) GREEDY_alpha (single machine m = 1) ----------
+// Scans by nondecreasing finish time; accepts cur iff w(C_i) <= (alpha_num / alpha_den) * w(cur)
+// where C_i is the set of currently accepted intervals conflicting with cur (overlap or same job).
+// Note: scanning `accepted` per item makes this implementation O(n^2).
+int64_t greedy_alpha_m1(std::vector<JobInterval> items, int64_t alpha_num, int64_t alpha_den) {
+    std::sort(items.begin(), items.end(), [](const JobInterval& a, const JobInterval& b) {
         if (a.finish != b.finish) return a.finish < b.finish;
         if (a.start != b.start) return a.start < b.start;
         return a.id < b.id;
     });
 
-    std::vector<Interval> accepted;
+    std::vector<JobInterval> accepted;
     std::vector<char> remove_flag;
     for (const auto& cur : items) {
         remove_flag.assign(accepted.size(), 0);
@@ -88,9 +93,8 @@ int64_t greedy_alpha_m1(std::vector<Interval> items, int64_t alpha_num, int64_t 
                 conflict_w += accepted[idx].weight;
             }
         }
-        // Accept iff w(C_i) <= (alpha_num / alpha_den) * w(i)
         if (conflict_w * alpha_den <= cur.weight * alpha_num) {
-            std::vector<Interval> next;
+            std::vector<JobInterval> next;
             next.reserve(accepted.size() + 1);
             for (size_t idx = 0; idx < accepted.size(); ++idx) {
                 if (!remove_flag[idx]) next.push_back(accepted[idx]);
@@ -106,9 +110,9 @@ int64_t greedy_alpha_m1(std::vector<Interval> items, int64_t alpha_num, int64_t 
 }
 
 // ---------- 3. Exact WIS DP O(n log n) (for k = 1 interval/job) ----------
-int64_t weighted_dp_wis(std::vector<Interval> items) {
+int64_t weighted_dp_wis(std::vector<JobInterval> items) {
     if (items.empty()) return 0;
-    std::sort(items.begin(), items.end(), [](const Interval& a, const Interval& b) {
+    std::sort(items.begin(), items.end(), [](const JobInterval& a, const JobInterval& b) {
         return a.finish < b.finish;
     });
     const int n = static_cast<int>(items.size());
@@ -127,10 +131,9 @@ int64_t weighted_dp_wis(std::vector<Interval> items) {
 
 // ---------- 4. Exact WJISP solver (branch-and-bound for small num_jobs) ----------
 struct WjispSolver {
-    std::vector<Interval> items;
+    std::vector<JobInterval> items;
     std::vector<int64_t> suffix_sum;
-    std::vector<int64_t> suffix_job_ub;
-    int num_jobs;
+    int num_jobs = 0;
     int64_t best = 0;
 
     void dfs(int idx, int64_t last_finish, uint32_t used_mask, int64_t cur_w) {
@@ -148,10 +151,10 @@ struct WjispSolver {
         dfs(idx + 1, last_finish, used_mask, cur_w);
     }
 
-    int64_t solve(std::vector<Interval> in, int nj) {
+    int64_t solve(std::vector<JobInterval> in, int nj) {
         items = std::move(in);
         num_jobs = nj;
-        std::sort(items.begin(), items.end(), [](const Interval& a, const Interval& b) {
+        std::sort(items.begin(), items.end(), [](const JobInterval& a, const JobInterval& b) {
             if (a.finish != b.finish) return a.finish < b.finish;
             return a.weight > b.weight;
         });
@@ -209,7 +212,7 @@ int main() {
     }
     f_wjisp.close();
 
-    // --- Experiment B: Single-interval WIS (n=50..500): GREEDY_0 vs GREEDY_0.5 vs DP ---
+    // --- Experiment B: Single-interval WIS (n=50..500, research generator): GREEDY_0 vs GREEDY_0.5 vs DP ---
     std::ofstream f_wis("data/erlebach_verify_wis.csv");
     f_wis << "seed,regime,n,dp_opt,greedy_eft_no_preempt,greedy_alpha_0_5,ratio_no_preempt,ratio_alpha_0_5,bound_4_ok\n";
 
@@ -245,6 +248,51 @@ int main() {
     }
     f_wis.close();
 
+    // --- Experiment C: Cross-check Erlebach & Spieksma (2003) claim directly on the team's official generator ---
+    // Uses generate_intervals() from src/generator.cpp (Pareto alpha=1.3, horizon=10000, max_weight=100)
+    // and dp_weighted_nlogn() from src/algorithms.cpp across n = 50..500 (step 50).
+    std::ofstream f_main_gen("data/erlebach_verify_main_gen.csv");
+    f_main_gen << "seed,regime,n,dp_opt,greedy_eft_no_preempt,greedy_alpha_0_5,ratio_no_preempt,ratio_alpha_0_5,bound_4_ok\n";
+
+    const std::vector<Regime> main_regimes = {Regime::UNIFORM, Regime::CLUSTERED, Regime::LONG_TAIL};
+    const int main_trials_per_n = 30; // 3 * 10 * 30 = 900 instances
+    const uint64_t MAIN_GEN_SEED = 20261225ULL;
+    int main_gen_violations = 0;
+    double max_main_no_preempt = 0.0, max_main_alpha = 0.0;
+
+    uint64_t seq = 0;
+    for (Regime reg : main_regimes) {
+        std::string reg_name = regime_to_string(reg);
+        for (int n = 50; n <= 500; n += 50) {
+            for (int t = 0; t < main_trials_per_n; ++t) {
+                uint64_t seed = MAIN_GEN_SEED + (++seq) * 1000003ULL;
+                auto main_items = generate_intervals(n, reg, seed);
+                auto dp_res = dp_weighted_nlogn(main_items);
+
+                std::vector<JobInterval> job_items;
+                job_items.reserve(main_items.size());
+                for (const auto& iv : main_items) {
+                    job_items.push_back({iv.id, iv.id, iv.start, iv.finish, iv.weight});
+                }
+
+                int64_t g0 = greedy_alpha_m1(job_items, 0, 1);
+                int64_t g_half = greedy_alpha_m1(job_items, 1, 2);
+                double r0 = static_cast<double>(dp_res.total_weight) / g0;
+                double rh = static_cast<double>(dp_res.total_weight) / g_half;
+                bool ok = (rh <= 4.0 + 1e-9);
+                if (!ok) ++main_gen_violations;
+                max_main_no_preempt = std::max(max_main_no_preempt, r0);
+                max_main_alpha = std::max(max_main_alpha, rh);
+
+                f_main_gen << seed << "," << reg_name << "," << n << ","
+                           << dp_res.total_weight << "," << g0 << "," << g_half << ","
+                           << std::fixed << std::setprecision(4) << r0 << "," << rh << ","
+                           << (ok ? 1 : 0) << "\n";
+            }
+        }
+    }
+    f_main_gen.close();
+
     std::cout << "=== Erlebach & Spieksma (2003) Verification ===\n";
     std::cout << "[WJISP] Unit-weight max OPT/ALG = " << max_ratio_unit << " (bound <= 2.0)\n";
     std::cout << "[WJISP] Arb-weight  max OPT/ALG = " << max_ratio_arb  << " (bound <= 8.0)\n";
@@ -252,5 +300,8 @@ int main() {
     std::cout << "[WIS]   GREEDY_0 (no preempt) max OPT/ALG = " << max_wis_no_preempt << " (unbounded)\n";
     std::cout << "[WIS]   GREEDY_0.5 (preempt)  max OPT/ALG = " << max_wis_alpha      << " (bound <= 4.0)\n";
     std::cout << "[WIS]   Total violations                  = " << wis_violations << "\n";
-    return (wjisp_violations == 0 && wis_violations == 0) ? 0 : 1;
+    std::cout << "[MainGen 900] GREEDY_0 max OPT/ALG   = " << max_main_no_preempt << " (unbounded)\n";
+    std::cout << "[MainGen 900] GREEDY_0.5 max OPT/ALG = " << max_main_alpha      << " (bound <= 4.0)\n";
+    std::cout << "[MainGen 900] Total violations       = " << main_gen_violations << "\n";
+    return (wjisp_violations == 0 && wis_violations == 0 && main_gen_violations == 0) ? 0 : 1;
 }

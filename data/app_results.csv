@@ -1,0 +1,16 @@
+scenario,algorithm,selected_count,total_weight,gap_vs_opt
+unweighted_count,Greedy_EFT,52,52,0.000000
+unweighted_count,Greedy_MaxWeight,52,52,0.000000
+unweighted_count,Greedy_MaxDensity,52,52,0.000000
+unweighted_count,GREEDY_alpha_0.5,52,52,0.000000
+unweighted_count,Weighted_DP_OPT,52,52,0.000000
+weight_duration_min,Greedy_EFT,52,490,0.142857
+weight_duration_min,Greedy_MaxWeight,3,530,0.056604
+weight_duration_min,Greedy_MaxDensity,52,470,0.191489
+weight_duration_min,GREEDY_alpha_0.5,31,550,0.018182
+weight_duration_min,Weighted_DP_OPT,19,560,0.000000
+weight_num_speakers,Greedy_EFT,52,84,0.154762
+weight_num_speakers,Greedy_MaxWeight,32,91,0.065934
+weight_num_speakers,Greedy_MaxDensity,48,88,0.102273
+weight_num_speakers,GREEDY_alpha_0.5,43,89,0.089888
+weight_num_speakers,Weighted_DP_OPT,39,97,0.000000

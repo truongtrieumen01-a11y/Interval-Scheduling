@@ -6,7 +6,9 @@
 - **Mến** - MSSV: `25110041`
 - **Khang** - MSSV: `25110028`
 
-Xem [báo cáo tiến độ tuần 3](report/week3_report.md) và [nhật ký sử dụng AI](AI_USAGE_LOG.md). Nhóm sẽ bổ sung thông tin kế thừa vòng 1 sau khi xác nhận chênh lệch MSSV.
+**Repository:** https://github.com/truongtrieumen01-a11y/Interval-Scheduling
+
+Toàn bộ mã nguồn, bộ kiểm chứng, thực nghiệm và tài liệu trong kho lưu trữ này được hai thành viên (`25110041`, `25110028`) tự thiết kế và xây dựng từ đầu.
 
 ---
 
@@ -14,98 +16,117 @@ Xem [báo cáo tiến độ tuần 3](report/week3_report.md) và [nhật ký s�
 
 ```text
 Interval Scheduling/
-|-- README.md                        # Hướng dẫn build, chạy chương trình và tổng quan dự án
+|-- .gitignore
+|-- README.md                        # Hướng dẫn build/run thống nhất cho toàn bộ dự án
 |-- AI_USAGE_LOG.md                  # Nhật ký sử dụng AI trung thực theo quy định đồ án
 |-- src/
-|   |-- interval.hpp                 # Cấu trúc Interval, ScheduleResult và đọc/ghi CSV
-|   |-- algorithms.hpp               # Khai báo các thuật toán Greedy, DP và Brute-Force
-|   |-- algorithms.cpp               # Cài đặt Greedy O(n log n), DP O(n log n) & O(n^2), Bitmask Verifier
-|   |-- generator.hpp                # Khai báo bộ sinh dữ liệu 3 chế độ (uniform, clustered, long-tail)
-|   |-- generator.cpp                # Cài đặt bộ sinh dữ liệu kèm seed tái lập và xuất CSV
-|   +-- main.cpp                     # CLI chạy kiểm chứng, phản ví dụ, test tối thiểu và giải bài toán
+|   |-- interval.hpp                 # Cấu trúc Interval, ScheduleResult, DPTraceStep & đọc CSV
+|   |-- algorithms.hpp               # Khai báo Greedy, Weighted DP và Bitmask Verifier
+|   |-- algorithms.cpp               # Cài đặt Greedy O(n log n), DP O(n log n)/O(n^2), Bitmask 2^n
+|   |-- generator.hpp                # Khai báo bộ sinh 3 regimes, Gap Study & Complexity Scaling
+|   |-- generator.cpp                # Cài đặt sinh dữ liệu deterministic (mt19937_64), xuất CSV
+|   |-- main.cpp                     # CLI chính (verify, counterexamples, min-tests, gap-study, scaling, solve)
+|   |-- research_verify.cpp          # Kiểm chứng Erlebach & Spieksma (2003) GREEDY_alpha (WIS & WJISP)
+|   +-- app_scheduler.cpp            # Ứng dụng lập lịch thực tế FOSDEM 2026 (553 phiên sự kiện)
 |-- tests/
-|   |-- hand_traceable.csv           # Ví dụ nhỏ tự tính tay và đối chiếu bảng DP
-|   |-- counterexample_1_eft.csv     # Phản ví dụ 1: Greedy Earliest Finish Time thất bại
-|   |-- counterexample_2_maxw.csv    # Phản ví dụ 2: Greedy Max Weight thất bại
-|   |-- counterexample_3_density.csv # Phản ví dụ 3: Greedy Max Weight Density thất bại
-|   +-- edge_cases_summary.txt       # Mô tả các edge cases đã kiểm thử tự động
+|   |-- hand_traceable.csv           # Ví dụ nhỏ tự tính tay (n = 6) đối chiếu bảng DP
+|   |-- counterexample_1_eft.csv     # Phản ví dụ 1: Greedy EFT thất bại (6 vs 105)
+|   |-- counterexample_2_maxw.csv    # Phản ví dụ 2: Greedy Max-Weight thất bại (10 vs 12)
+|   |-- counterexample_3_density.csv # Phản ví dụ 3: Greedy Max-Density thất bại (10 vs 18)
+|   +-- edge_cases_summary.txt       # Mô tả các edge cases kiểm thử tự động
 |-- data/
-|   +-- week1_gap_prototype.csv      # Dữ liệu thử nghiệm bước đầu của bộ sinh 3 regimes (có seed)
+|   |-- week1_gap_prototype.csv      # Dữ liệu mẫu Tuần 1 (base_seed = 42, 180 dòng)
+|   |-- gap_study_raw.csv            # Dữ liệu thô Gap Study (3.000 trials, lưu seed 64-bit)
+|   |-- gap_study_summary.csv        # Thống kê median/max và worst_seed theo (regime, n)
+|   |-- complexity_scaling.csv       # Số liệu runtime scaling (n = 500..20.000)
+|   |-- erlebach_verify_wis.csv      # Kết quả kiểm chứng WIS (540 instances)
+|   |-- erlebach_verify_wjisp.csv    # Kết quả kiểm chứng WJISP (600 instances)
+|   |-- raw_fosdem2026_schedule.xml  # Dữ liệu gốc lịch hội nghị FOSDEM 2026
+|   |-- app_fosdem2026.csv           # Dữ liệu FOSDEM 2026 đã làm sạch (553 phiên)
+|   +-- app_results.csv              # Kết quả đối chiếu Greedy vs GREEDY_0.5 vs DP trên FOSDEM 2026
 |-- scripts/
-|   +-- verify_all.ps1               # Script biên dịch và chạy toàn bộ bộ test Tuần 1
+|   |-- verify_all.ps1               # Biên dịch và chạy toàn bộ bộ test hồi quy lõi
+|   |-- plot_gap_study.py            # Xuất biểu đồ SVG (thuần Python stdlib)
+|   |-- render_charts_png.ps1        # Xuất biểu đồ PNG chất lượng cao (.NET System.Drawing)
+|   +-- prepare_fosdem.py            # Làm sạch raw_fosdem2026_schedule.xml -> app_fosdem2026.csv
 +-- report/
-    |-- proof_and_complexity.md      # Chứng minh Greedy (Exchange Argument) & Phân tích độ phức tạp
-    |-- research_notes.md            # Đọc & phân tích CLRS 16.1, TAOCP và bài báo Erlebach & Spieksma (2003)
-    |-- application_plan.md          # Thiết kế mô hình hóa bài toán thực tế (100+ bản ghi) cho Tuần 2
-    +-- self_explanation_week1.md    # Bản nháp Self-Explanation cho các phần hoàn thành ở Tuần 1
+    |-- week1_report.md              # Báo cáo tiến độ Tuần 1
+    |-- week2_report.md              # Báo cáo tiến độ Tuần 2 & Kế hoạch Tuần 3
+    |-- week3_men_final_draft.md     # Bản nháp báo cáo cuối kỳ (phần của Mến: Proof, Complexity, Gap Study, Self-Explanation)
+    +-- figures/                     # Biểu đồ Gap Study & Runtime Scaling (SVG & PNG)
 ```
 
 ---
 
-## Yêu cầu hệ thống & Hướng dẫn Build / Run
+## Yêu cầu hệ thống
 
-### Yêu cầu
 - Trình biên dịch C++17 trở lên (đã kiểm thử với `g++ 16.1.0` trên Windows / MSYS2).
+- Python 3 (chỉ cần thư viện chuẩn cho `scripts/plot_gap_study.py` và `scripts/prepare_fosdem.py`).
+- Windows PowerShell 5.1 (cho `scripts/verify_all.ps1` và `scripts/render_charts_png.ps1`).
+
+> **Lưu ý khi mở file CSV:** Không mở và bấm **Save** các file `data/gap_study_*.csv` bằng Microsoft Excel, vì Excel sẽ tự động làm tròn `seed` 64-bit (19–20 chữ số) sang dạng khoa học (`1.30E+19`), làm mất khả năng tái lập. Hãy dùng VS Code hoặc trình đọc văn bản.
+
+---
+
+## Hướng dẫn Build & Run thống nhất
 
 ### Biên dịch (Build)
 Chạy từ thư mục gốc của repo.
 ```powershell
 New-Item -ItemType Directory -Force build | Out-Null
 g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/main.cpp -o build/scheduler.exe
-```
 
-### Chạy chương trình (Run)
-```powershell
-# 1. Chạy bộ kiểm chứng Brute-Force (1500 trials Weighted n<=20 + 500 trials Unweighted)
+# Kiểm chứng Brute-Force bitmask (1500 trials Weighted n<=20 + 500 trials Unweighted)
 .\build\scheduler.exe --verify 1500 20261211
 
-# 2. Chạy 3 phản ví dụ nhỏ nơi Greedy thất bại trước Weighted DP (đối chiếu Brute-Force)
+# Chạy 3 phản ví dụ nơi Greedy thất bại trước Weighted DP / Brute-Force
 .\build\scheduler.exe --counterexamples
 
-# 3. Chạy bộ test tối thiểu (hand-traceable + edge cases + benchmark quy mô lớn)
+# Chạy bộ test tối thiểu (ví dụ tính tay, 4 edge cases, benchmark lớn)
 .\build\scheduler.exe --min-tests
 
-# 4. Sinh thử nghiệm dữ liệu Gap Study (kèm seed) ra CSV
-.\build\scheduler.exe --generate-sample-csv data/week1_gap_prototype.csv 42
+# Chạy full Gap Study (n=50..500, 3 regimes, 100 trials/điểm = 3000 mẫu, kèm seed)
+.\build\scheduler.exe --gap-study 100 20261219 data/gap_study_raw.csv data/gap_study_summary.csv
 
-# 5. Giải một file CSV bất kỳ (định dạng: id,start,finish,weight)
+# Đo đạc runtime scaling O(n log n) vs O(n^2) (n=500..20000)
+.\build\scheduler.exe --scaling data/complexity_scaling.csv 20261219
+
+# Giải một file CSV bất kỳ (định dạng: id,start,finish,weight)
 .\build\scheduler.exe --solve tests/hand_traceable.csv
 ```
 
-Hoặc chạy toàn bộ quy trình kiểm thử Tuần 1 bằng một lệnh:
+Hoặc chạy toàn bộ bài kiểm thử lõi bằng một lệnh:
 ```powershell
 .\scripts\verify_all.ps1
 ```
 
----
-
-## Kiểm chứng nghiên cứu và ứng dụng FOSDEM
-
-Từ thư mục gốc, biên dịch và chạy hai chương trình. Experiment C dùng `generate_intervals()` với seed gốc `20261225` và xuất `900` mẫu vào `data/erlebach_verify_main_gen.csv`. Ứng dụng FOSDEM đọc `data/app_fosdem2026.csv` và xuất `data/app_results.csv` cùng lịch đã chọn.
-
+### 2. Kiểm chứng bài báo Erlebach & Spieksma (2003) (`build/research_verify.exe`)
 ```powershell
-New-Item -ItemType Directory -Force build | Out-Null
-g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/research_verify.cpp -o build/research_verify.exe
+g++ -std=c++17 -O2 -Wall -Wextra src/research_verify.cpp -o build/research_verify.exe
 .\build\research_verify.exe
+```
+*(Ghi chú: Bộ sinh dữ liệu trong `research_verify.cpp` dùng `lognormal` với `horizon = 1000`, `max_weight = 200` + `5%` spike `x10`; khác tham số với `src/generator.cpp` dùng `Pareto alpha=1.3`, `horizon = 10000`, `max_weight = 100`.)*
 
+### 3. Ứng dụng lập lịch thực tế FOSDEM 2026 (`build/app_scheduler.exe`)
+```powershell
+# (Tùy chọn) Chạy lại bước làm sạch từ XML gốc
+python scripts/prepare_fosdem.py
+
+# Biên dịch và chạy so sánh Greedy vs GREEDY_0.5 vs Weighted DP trên 553 phiên thật
 g++ -std=c++17 -O2 -Wall -Wextra src/app_scheduler.cpp -o build/app_scheduler.exe
 .\build\app_scheduler.exe
 ```
 
-Sau khi chạy hai chương trình, dùng Python 3 và Windows PowerShell để vẽ lại ba cặp biểu đồ trong [report/figures](report/figures).
-
+### 4. Vẽ lại biểu đồ Gap Study & Runtime Scaling
 ```powershell
-python scripts/plot_research_app.py
-powershell -ExecutionPolicy Bypass -File scripts/render_research_app_png.ps1
+python scripts/plot_gap_study.py
+powershell -ExecutionPolicy Bypass -File scripts/render_charts_png.ps1
 ```
-
-Xem phương pháp, kết quả và giới hạn của phép thử trong [bản nháp nghiên cứu và ứng dụng](report/week3_khang_final_draft.md).
 
 ---
 
-## Phân công Tuần 1 & Tiến độ
+## Quy ước kỹ thuật quan trọng
 
-| Thành viên | Nhiệm vụ chính Tuần 1 | Trạng thái |
-| :--- | :--- | :--- |
-| **Mến (25110041)** | Greedy `O(n log n)`, Weighted DP (`O(n log n)` & `O(n^2)` + traceback), 3+ phản ví dụ, bộ test tối thiểu, Chứng minh Exchange Argument & Phân tích độ phức tạp | Hoàn thành Tuần 1 |
-| **Khang (25110028)** | Nâng cấp Brute-Force Verifier (Weighted bitmask, >= 1.000 trials, 0 mismatches), bộ sinh 3 regimes (`uniform`, `clustered`, `long-tail`) xuất CSV + seed, Nghiên cứu bài báo khoa học & thiết kế kịch bản ứng dụng 100+ bản ghi | Hoàn thành Tuần 1 |
+- **Khoảng nửa mở `[start, finish)`:** Hai khoảng chạm đầu mút (`finish_a == start_b`) được coi là **tương thích** (không xung đột).
+- **Công thức Gap:** Luôn tính theo `optimal / greedy - 1` (không dùng `(optimal - greedy) / optimal`).
+- **Tính độc lập của `unweighted_gap`:** Trong `--gap-study`, giá trị tối ưu không trọng số được tính thực tế bằng **DP có trọng số đơn vị (`w_i = 1`)** chứ không gán cứng `0.0`.

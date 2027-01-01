@@ -266,6 +266,8 @@ int main(int argc, char* argv[]) {
                   << "  scheduler --counterexamples\n"
                   << "  scheduler --min-tests\n"
                   << "  scheduler --generate-sample-csv <out.csv> [seed=42]\n"
+                  << "  scheduler --gap-study [trials=100] [seed=20261219] [raw.csv] [summary.csv]\n"
+                  << "  scheduler --scaling [out.csv] [seed=20261219]\n"
                   << "  scheduler --solve <input.csv>\n";
         return 0;
     }
@@ -288,6 +290,25 @@ int main(int argc, char* argv[]) {
             uint64_t seed = (argc >= 4) ? std::stoull(argv[3]) : 42ULL;
             write_gap_csv_sample(out_path, seed);
             std::cout << "Generated sample gap CSV at: " << out_path << " (base_seed=" << seed << ")\n";
+            return 0;
+        }
+        if (cmd == "--gap-study") {
+            int trials = (argc >= 3) ? std::stoi(argv[2]) : 100;
+            uint64_t seed = (argc >= 4) ? std::stoull(argv[3]) : 20261219ULL;
+            std::string raw_path = (argc >= 5) ? argv[4] : "data/gap_study_raw.csv";
+            std::string sum_path = (argc >= 6) ? argv[5] : "data/gap_study_summary.csv";
+            std::cout << "=== RUNNING FULL GAP STUDY (n=50..500, 3 regimes, trials=" << trials
+                      << ", base_seed=" << seed << ") ===\n";
+            write_gap_study_full(raw_path, sum_path, trials, seed);
+            std::cout << "Raw CSV    : " << raw_path << "\n";
+            std::cout << "Summary CSV: " << sum_path << "\n";
+            return 0;
+        }
+        if (cmd == "--scaling") {
+            std::string out_path = (argc >= 3) ? argv[2] : "data/complexity_scaling.csv";
+            uint64_t seed = (argc >= 4) ? std::stoull(argv[3]) : 20261219ULL;
+            write_complexity_scaling_csv(out_path, seed);
+            std::cout << "Generated complexity scaling CSV at: " << out_path << " (base_seed=" << seed << ")\n";
             return 0;
         }
         if (cmd == "--solve") {

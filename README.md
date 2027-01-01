@@ -6,7 +6,7 @@
 - **Mến** - MSSV: `25110041`
 - **Khang** - MSSV: `25110028`
 
-Toàn bộ mã nguồn, bộ kiểm chứng và tài liệu kỹ thuật trong kho lưu trữ này được hai thành viên (`25110041`, `25110028`) tự thiết kế và xây dựng từ đầu.
+Xem [báo cáo tiến độ tuần 3](report/week3_report.md) và [nhật ký sử dụng AI](AI_USAGE_LOG.md). Nhóm sẽ bổ sung thông tin kế thừa vòng 1 sau khi xác nhận chênh lệch MSSV.
 
 ---
 
@@ -48,7 +48,7 @@ Interval Scheduling/
 - Trình biên dịch C++17 trở lên (đã kiểm thử với `g++ 16.1.0` trên Windows / MSYS2).
 
 ### Biên dịch (Build)
-Tại thư mục gốc `d:\Interval Scheduling`:
+Chạy từ thư mục gốc của repo.
 ```powershell
 New-Item -ItemType Directory -Force build | Out-Null
 g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/main.cpp -o build/scheduler.exe
@@ -76,6 +76,30 @@ Hoặc chạy toàn bộ quy trình kiểm thử Tuần 1 bằng một lệnh:
 ```powershell
 .\scripts\verify_all.ps1
 ```
+
+---
+
+## Kiểm chứng nghiên cứu và ứng dụng FOSDEM
+
+Từ thư mục gốc, biên dịch và chạy hai chương trình. Experiment C dùng `generate_intervals()` với seed gốc `20261225` và xuất `900` mẫu vào `data/erlebach_verify_main_gen.csv`. Ứng dụng FOSDEM đọc `data/app_fosdem2026.csv` và xuất `data/app_results.csv` cùng lịch đã chọn.
+
+```powershell
+New-Item -ItemType Directory -Force build | Out-Null
+g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/research_verify.cpp -o build/research_verify.exe
+.\build\research_verify.exe
+
+g++ -std=c++17 -O2 -Wall -Wextra src/app_scheduler.cpp -o build/app_scheduler.exe
+.\build\app_scheduler.exe
+```
+
+Sau khi chạy hai chương trình, dùng Python 3 và Windows PowerShell để vẽ lại ba cặp biểu đồ trong [report/figures](report/figures).
+
+```powershell
+python scripts/plot_research_app.py
+powershell -ExecutionPolicy Bypass -File scripts/render_research_app_png.ps1
+```
+
+Xem phương pháp, kết quả và giới hạn của phép thử trong [bản nháp nghiên cứu và ứng dụng](report/week3_khang_final_draft.md).
 
 ---
 

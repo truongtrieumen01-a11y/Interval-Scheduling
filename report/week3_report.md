@@ -13,12 +13,7 @@
 - **Nhánh `feat/gap-study` (Mến - `25110041`, đã merge lên `main`):**
   - Commit [`ef3b87b`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/ef3b87bf25f0a2379d40567f8600ddeb09876eac) — `docs(w3): restore README/AI_USAGE_LOG, add Week 2 report and Mến's Week 3 final draft` *(lúc `2026-12-25 20:05:18 +0700`, `5 files changed, 474 insertions(+)`: `AI_USAGE_LOG.md`, `README.md`, `data/app_results.csv`, `report/week2_report.md`, `report/week3_men_final_draft.md`)*
   - **PR #3 (đã hợp nhất vào `main`):** [`d43ef59`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/d43ef59d34e222a5392217fa05d6be061ae56ee5) — `Merge pull request #3 from truongtrieumen01-a11y/feat/gap-study` *(lúc `2026-12-25 20:11:08 +0700`)*
-- **Phần Khang chuẩn bị cho nhánh `feat/w3-research-app-report`:** Mã, dữ liệu và tài liệu dưới đây có trong thư mục local. Việc đưa 4 commit lên nhánh và mở PR vào `main` còn chờ thực hiện.
-  - Dự kiến chia `4` commit chuẩn từ `origin/main` (`d43ef59`):
-    1. `feat(research): cross-verify GREEDY_alpha on main Pareto generator (900 trials)` (`src/research_verify.cpp`, `data/erlebach_verify_main_gen.csv`)
-    2. `feat(app): add O(n log n) EFT, DP schedule traceback, and FOSDEM filtering stats` (`src/app_scheduler.cpp`, `scripts/prepare_fosdem.py`, `data/app_fosdem_selected_summary.txt`)
-    3. `feat(charts): add SVG/PNG figures for Erlebach (2003) and FOSDEM 2026` (`scripts/plot_research_app.py`, `scripts/render_research_app_png.ps1`, `report/figures/erlebach_*`, `report/figures/fosdem_*`)
-    4. `docs(w3): add Khang's Week 3 final draft, update README and AI_USAGE_LOG` (`report/week3_khang_final_draft.md`, `AI_USAGE_LOG.md`, `README.md`)
+- **Nhánh `feat/research-and-app` (Khang):** Mã và CSV Experiment C, ứng dụng FOSDEM, script tạo biểu đồ và nhật ký AI đã có trên nhánh. Ba cặp hình và bản nháp đã chỉnh được bổ sung cùng bản cập nhật này. Nhánh còn chờ review và hợp nhất vào `main`.
 
 ---
 
@@ -27,7 +22,7 @@
 | Thành viên | Công việc hoàn thành | File chính | Trạng thái theo phản hồi của GVHD |
 | :--- | :--- | :--- | :--- |
 | **Mến (`25110041`)** | Đồng bộ `main` sau PR #1 & #2; chạy kiểm thử hồi quy toàn bộ `verify_all.ps1`, `--gap-study`, `--scaling`, `research_verify`, `app_scheduler`; khôi phục & cập nhật `README.md`, `AI_USAGE_LOG.md`; đưa `data/app_results.csv` lên `main`; hoàn thành dự thảo phần Lý thuyết, Complexity, Gap Study & Self-Explanation. | `README.md`, `AI_USAGE_LOG.md`, `data/app_results.csv`, `report/week2_report.md`, `report/week3_men_final_draft.md` | Thầy xác nhận đã khôi phục `README.md`, `AI_USAGE_LOG.md`, bổ sung `data/app_results.csv` và hợp nhất vào `main` trong hạn. |
-| **Khang (`25110028`)** | Đóng lỗ hổng Generator bằng Experiment C (`900` mẫu trên `src/generator.cpp`); tách `greedy_eft_nlogn` (`O(n log n)`) và thêm DP traceback cho FOSDEM 2026; in thống kê lọc XML (`554 -> 553`); vẽ `3` cặp biểu đồ `.png`/`.svg`; hoàn thành dự thảo Research, Application & Self-Explanation; cập nhật `AI_USAGE_LOG.md` & `README.md`. | `src/research_verify.cpp`, `src/app_scheduler.cpp`, `scripts/prepare_fosdem.py`, `scripts/plot_research_app.py`, `scripts/render_research_app_png.ps1`, `data/erlebach_verify_main_gen.csv`, `data/app_fosdem_selected_summary.txt`, `report/figures/*`, `report/week3_khang_final_draft.md` | Thầy xác nhận số liệu WJISP, WIS và FOSDEM đã có trên kho. Experiment C, 3 cặp biểu đồ và dự thảo của Khang cần được đưa lên kho để thầy chạy lại. |
+| **Khang (`25110028`)** | Đóng lỗ hổng Generator bằng Experiment C (`900` mẫu trên `src/generator.cpp`); tách `greedy_eft_nlogn` (`O(n log n)`) và thêm DP traceback cho FOSDEM 2026; in thống kê lọc XML (`554 -> 553`); vẽ `3` cặp biểu đồ `.png`/`.svg`; hoàn thành dự thảo Research, Application & Self-Explanation; cập nhật `AI_USAGE_LOG.md` & `README.md`. | `src/research_verify.cpp`, `src/app_scheduler.cpp`, `scripts/prepare_fosdem.py`, `scripts/plot_research_app.py`, `scripts/render_research_app_png.ps1`, `data/erlebach_verify_main_gen.csv`, `data/app_fosdem_selected_summary.txt`, `report/figures/*`, `report/week3_khang_final_draft.md` | Thầy xác nhận số liệu WJISP, WIS và FOSDEM đã có trên kho. Experiment C, 3 cặp biểu đồ và dự thảo của Khang đã có trên nhánh `feat/research-and-app`, chờ thầy kiểm tra lại. |
 
 ---
 
@@ -40,12 +35,12 @@ Thầy duyệt tiến độ **tuần 3/4** và xác nhận việc khôi phục c
 - **3 Phản ví dụ Greedy thất bại:** EFT (`6` vs `105`), Max-Weight (`10` vs `12`), Max-Density (`10` vs `18`).
 - **Minimum Test Cases & Benchmark:** `tests/hand_traceable.csv` khớp bảng DP (`weight = 8, count = 3, ids = [1, 3, 5]`); Pass `4` edge cases (`Empty`, `Single`, `All-duplicate`, `Nested n=18`); `Nested Worst-Case n = 10.000` cho `DP O(n log n) = 0.275 ms` vs `DP O(n^2) = 11.050 ms`.
 
-GVHD xác nhận ba phản ví dụ và ví dụ truy vết tay với trọng số `8`, `3` phiên, mã `[1, 3, 5]`. Trong bản thư mục local đang rà soát, CLI và bộ test được dẫn ở mục này chưa có đủ để chạy theo README.
+GVHD xác nhận ba phản ví dụ và ví dụ truy vết tay với trọng số `8`, `3` phiên, mã `[1, 3, 5]`. CLI và dữ liệu kiểm thử có trên nhánh này. Kết quả benchmark ở trên là số liệu được ghi nhận trên `main`.
 
 ### 3.2. Kiểm chứng chéo Erlebach & Spieksma (2003) (`src/research_verify.cpp`, `2.040` mẫu)
 - **Experiment A (`WJISP`, `600` mẫu, `data/erlebach_verify_wjisp.csv`):** `unit_jisp` max `1.3333 <= 2.0`; `arb_wjisp` max `1.6275 <= 8.0` (**`0` vi phạm**).
 - **Experiment B (`WIS` stress lognormal + spike `x10`, `540` mẫu, `data/erlebach_verify_wis.csv`):** `GREEDY_0` max vọt lên **`7.7458`** (`clustered`), trong khi `GREEDY_0.5` giữ max **`1.3864 <= 4.0`** (**`0` vi phạm**).
-- **Experiment C (kết quả local, chờ GVHD chạy lại trên kho, generator chính thức `src/generator.cpp`, `900` mẫu, `BASE_SEED = 20261225`, `data/erlebach_verify_main_gen.csv`):**
+- **Experiment C (đã có trên nhánh `feat/research-and-app`, chờ GVHD chạy lại, generator chính thức `src/generator.cpp`, `900` mẫu, `BASE_SEED = 20261225`, `data/erlebach_verify_main_gen.csv`):**
   - `GREEDY_0` (không preemption) max `OPT/ALG = 1.7211` (`clustered`).
   - `GREEDY_0.5` (preemptive) max `OPT/ALG = 1.2177 <= 4.0` (`clustered`), **`0 / 900` vi phạm**.
 - **Biểu đồ đã xuất:** `report/figures/erlebach_wis_ratios.png`, `report/figures/erlebach_wjisp_bounds.png` (kèm bản `.svg`).
@@ -62,14 +57,14 @@ GVHD xác nhận ba phản ví dụ và ví dụ truy vết tay với trọng s�
 ## 4. Công cụ AI, số giờ và thông tin nhóm
 
 - **Công cụ AI:** Nhật ký `AI_USAGE_LOG.md` ghi `Antigravity (AI Assistant)` cho hỗ trợ tuần 3, gồm rà soát mã, thực nghiệm, biểu đồ và bản nháp. `Codex` hỗ trợ đối chiếu bản local với phản hồi của GVHD và chỉnh hồ sơ tuần 3. Nhóm cần đối chiếu tên công cụ với bản khai trên hệ thống và rà lại các nội dung đã chỉnh trước khi nộp.
-- **Số giờ thực tế:** Mến **[5]**, Khang **[4]**. Hai thành viên điền theo công việc thực tế.
+- **Số giờ thực tế:** Mến **5 giờ**, Khang **4 giờ**.
 - **Thông tin nhóm và phần kế thừa vòng 1:** **[Nhóm bổ sung sau khi xác nhận chênh lệch MSSV và xác định phần mã kế thừa.]**
 
 ## 5. Kế hoạch Tuần 4 (Hoàn tất hợp nhất, Chốt báo cáo cuối kỳ & Oral Defense)
 
 - **Bước 1 — Hợp nhất PR Tuần 3 lên `main` (Ngày 1–2):**
-  - **Khang (`25110028`):** Biên dịch & chạy kiểm tra lại trên máy bằng `README.md`, push `4` commit trên nhánh `feat/w3-research-app-report` và mở PR #4 vào `main`.
-  - **Mến (`25110041`):** Review PR #4, merge vào `main` và chạy lại kiểm thử toàn diện trên bản `main` hợp nhất.
+  - **Khang (`25110028`):** Biên dịch và chạy kiểm tra theo `README.md`, sau đó mở PR từ `feat/research-and-app` vào `main`.
+  - **Mến (`25110041`):** Review PR, merge vào `main` và chạy lại kiểm thử toàn diện trên bản `main` hợp nhất.
 - **Bước 2 — Ghép Báo cáo cuối kỳ thống nhất (Ngày 3–4):**
   - Hợp nhất `report/week3_men_final_draft.md` và `report/week3_khang_final_draft.md` thành báo cáo cuối kỳ hoàn chỉnh (`report/final_report.md` và bản PDF nếu cần nộp), đảm bảo đủ `6` cặp biểu đồ và liên kết bảng số liệu đồng nhất.
 - **Bước 3 — Rà soát Rubric & Academic Integrity (Ngày 5):**

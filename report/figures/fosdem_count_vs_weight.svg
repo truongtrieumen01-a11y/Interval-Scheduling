@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="680" viewBox="0 0 1220 680">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="610.0" y="30" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1F4E79">FOSDEM 2026 Real Schedule (n = 553): Selected Count vs Total Weight</text>
+<text x="610.0" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#555555">Unweighted baseline: all 5 algorithms select 52 events | Weighted scenarios expose count-vs-value tradeoff</text>
+<rect x="72.00" y="80.00" width="525.00" height="230.00" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+<text x="334.50" y="70.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222222">Duration-Weighted (minutes) — Selected Event Count</text>
+<line x1="72.00" y1="310.00" x2="597.00" y2="310.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="314.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0</text>
+<line x1="72.00" y1="264.00" x2="597.00" y2="264.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="268.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">12</text>
+<line x1="72.00" y1="218.00" x2="597.00" y2="218.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="222.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">24</text>
+<line x1="72.00" y1="172.00" x2="597.00" y2="172.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="176.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">36</text>
+<line x1="72.00" y1="126.00" x2="597.00" y2="126.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="130.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">48</text>
+<line x1="72.00" y1="80.00" x2="597.00" y2="80.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="84.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">60</text>
+<rect x="95.10" y="110.67" width="58.80" height="199.33" fill="#D95F02" rx="2"/>
+<text x="124.50" y="104.67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">52</text>
+<text x="124.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Greedy EFT</text>
+<rect x="200.10" y="298.50" width="58.80" height="11.50" fill="#7570B3" rx="2"/>
+<text x="229.50" y="292.50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">3</text>
+<text x="229.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Weight</text>
+<rect x="305.10" y="110.67" width="58.80" height="199.33" fill="#66A61E" rx="2"/>
+<text x="334.50" y="104.67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">52</text>
+<text x="334.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Density</text>
+<rect x="410.10" y="191.17" width="58.80" height="118.83" fill="#1B9E77" rx="2"/>
+<text x="439.50" y="185.17" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">31</text>
+<text x="439.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">GREEDY_0.5</text>
+<rect x="515.10" y="237.17" width="58.80" height="72.83" fill="#1F4E79" rx="2"/>
+<text x="544.50" y="231.17" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">19</text>
+<text x="544.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">DP (OPT)</text>
+<text x="20.00" y="195.00" text-anchor="middle" transform="rotate(-90 20.00 195.00)" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333333">Selected Events</text>
+<rect x="663.00" y="80.00" width="525.00" height="230.00" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+<text x="925.50" y="70.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222222">Duration-Weighted (minutes) — Total Weight Achieved</text>
+<line x1="663.00" y1="310.00" x2="1188.00" y2="310.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="314.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0</text>
+<line x1="663.00" y1="264.00" x2="1188.00" y2="264.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="268.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">124</text>
+<line x1="663.00" y1="218.00" x2="1188.00" y2="218.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="222.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">248</text>
+<line x1="663.00" y1="172.00" x2="1188.00" y2="172.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="176.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">372</text>
+<line x1="663.00" y1="126.00" x2="1188.00" y2="126.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="130.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">496</text>
+<line x1="663.00" y1="80.00" x2="1188.00" y2="80.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="84.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">620</text>
+<rect x="686.10" y="128.23" width="58.80" height="181.77" fill="#D95F02" rx="2"/>
+<text x="715.50" y="122.23" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">490 (14.3%)</text>
+<text x="715.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Greedy EFT</text>
+<rect x="791.10" y="113.39" width="58.80" height="196.61" fill="#7570B3" rx="2"/>
+<text x="820.50" y="107.39" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">530 (5.7%)</text>
+<text x="820.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Weight</text>
+<rect x="896.10" y="135.65" width="58.80" height="174.35" fill="#66A61E" rx="2"/>
+<text x="925.50" y="129.65" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">470 (19.1%)</text>
+<text x="925.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Density</text>
+<rect x="1001.10" y="105.97" width="58.80" height="204.03" fill="#1B9E77" rx="2"/>
+<text x="1030.50" y="99.97" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">550 (1.8%)</text>
+<text x="1030.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">GREEDY_0.5</text>
+<rect x="1106.10" y="102.26" width="58.80" height="207.74" fill="#1F4E79" rx="2"/>
+<text x="1135.50" y="96.26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">560</text>
+<text x="1135.50" y="328.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">DP (OPT)</text>
+<text x="611.00" y="195.00" text-anchor="middle" transform="rotate(-90 611.00 195.00)" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333333">Total Weight</text>
+<rect x="72.00" y="382.00" width="525.00" height="230.00" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+<text x="334.50" y="372.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222222">Speaker-Weighted (speakers) — Selected Event Count</text>
+<line x1="72.00" y1="612.00" x2="597.00" y2="612.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="616.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0</text>
+<line x1="72.00" y1="566.00" x2="597.00" y2="566.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="570.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">12</text>
+<line x1="72.00" y1="520.00" x2="597.00" y2="520.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="524.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">24</text>
+<line x1="72.00" y1="474.00" x2="597.00" y2="474.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="478.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">36</text>
+<line x1="72.00" y1="428.00" x2="597.00" y2="428.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="432.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">48</text>
+<line x1="72.00" y1="382.00" x2="597.00" y2="382.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="64.00" y="386.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">60</text>
+<rect x="95.10" y="412.67" width="58.80" height="199.33" fill="#D95F02" rx="2"/>
+<text x="124.50" y="406.67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">52</text>
+<text x="124.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Greedy EFT</text>
+<rect x="200.10" y="489.33" width="58.80" height="122.67" fill="#7570B3" rx="2"/>
+<text x="229.50" y="483.33" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">32</text>
+<text x="229.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Weight</text>
+<rect x="305.10" y="428.00" width="58.80" height="184.00" fill="#66A61E" rx="2"/>
+<text x="334.50" y="422.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">48</text>
+<text x="334.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Density</text>
+<rect x="410.10" y="447.17" width="58.80" height="164.83" fill="#1B9E77" rx="2"/>
+<text x="439.50" y="441.17" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">43</text>
+<text x="439.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">GREEDY_0.5</text>
+<rect x="515.10" y="462.50" width="58.80" height="149.50" fill="#1F4E79" rx="2"/>
+<text x="544.50" y="456.50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">39</text>
+<text x="544.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">DP (OPT)</text>
+<text x="20.00" y="497.00" text-anchor="middle" transform="rotate(-90 20.00 497.00)" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333333">Selected Events</text>
+<rect x="663.00" y="382.00" width="525.00" height="230.00" fill="#FAFAFA" stroke="#CCCCCC" stroke-width="1"/>
+<text x="925.50" y="372.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" fill="#222222">Speaker-Weighted (speakers) — Total Weight Achieved</text>
+<line x1="663.00" y1="612.00" x2="1188.00" y2="612.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="616.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">0</text>
+<line x1="663.00" y1="566.00" x2="1188.00" y2="566.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="570.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">22</text>
+<line x1="663.00" y1="520.00" x2="1188.00" y2="520.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="524.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">44</text>
+<line x1="663.00" y1="474.00" x2="1188.00" y2="474.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="478.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">66</text>
+<line x1="663.00" y1="428.00" x2="1188.00" y2="428.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="432.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">88</text>
+<line x1="663.00" y1="382.00" x2="1188.00" y2="382.00" stroke="#E6E6E6" stroke-width="1"/>
+<text x="655.00" y="386.00" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#444444">110</text>
+<rect x="686.10" y="436.36" width="58.80" height="175.64" fill="#D95F02" rx="2"/>
+<text x="715.50" y="430.36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">84 (15.5%)</text>
+<text x="715.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Greedy EFT</text>
+<rect x="791.10" y="421.73" width="58.80" height="190.27" fill="#7570B3" rx="2"/>
+<text x="820.50" y="415.73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">91 (6.6%)</text>
+<text x="820.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Weight</text>
+<rect x="896.10" y="428.00" width="58.80" height="184.00" fill="#66A61E" rx="2"/>
+<text x="925.50" y="422.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">88 (10.2%)</text>
+<text x="925.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">Max-Density</text>
+<rect x="1001.10" y="425.91" width="58.80" height="186.09" fill="#1B9E77" rx="2"/>
+<text x="1030.50" y="419.91" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">89 (9.0%)</text>
+<text x="1030.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">GREEDY_0.5</text>
+<rect x="1106.10" y="409.18" width="58.80" height="202.82" fill="#1F4E79" rx="2"/>
+<text x="1135.50" y="403.18" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#222222">97</text>
+<text x="1135.50" y="630.00" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#333333">DP (OPT)</text>
+<text x="611.00" y="497.00" text-anchor="middle" transform="rotate(-90 611.00 497.00)" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#333333">Total Weight</text>
+<text x="610.0" y="662" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#555555">Percentage in parentheses on Total Weight bars denotes optimality gap: optimal / greedy - 1.</text>
+</svg>

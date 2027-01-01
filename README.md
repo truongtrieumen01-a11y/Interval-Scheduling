@@ -8,7 +8,7 @@
 
 **Repository:** https://github.com/truongtrieumen01-a11y/Interval-Scheduling
 
-Toàn bộ mã nguồn, bộ kiểm chứng, thực nghiệm và tài liệu trong kho lưu trữ này được hai thành viên (`25110041`, `25110028`) tự thiết kế và xây dựng từ đầu.
+Phần kế thừa vòng 1 và thông tin nhóm được ghi trong [báo cáo cuối kỳ](report/final_report.md). Phạm vi hỗ trợ AI được ghi trong [nhật ký AI](AI_USAGE_LOG.md).
 
 ---
 
@@ -102,10 +102,10 @@ Hoặc chạy toàn bộ bài kiểm thử lõi bằng một lệnh:
 
 ### 2. Kiểm chứng bài báo Erlebach & Spieksma (2003) (`build/research_verify.exe`)
 ```powershell
-g++ -std=c++17 -O2 -Wall -Wextra src/research_verify.cpp -o build/research_verify.exe
+g++ -std=c++17 -O2 -Wall -Wextra -Isrc src/algorithms.cpp src/generator.cpp src/research_verify.cpp -o build/research_verify.exe
 .\build\research_verify.exe
 ```
-*(Ghi chú: Bộ sinh dữ liệu trong `research_verify.cpp` dùng `lognormal` với `horizon = 1000`, `max_weight = 200` + `5%` spike `x10`; khác tham số với `src/generator.cpp` dùng `Pareto alpha=1.3`, `horizon = 10000`, `max_weight = 100`.)*
+Experiments A và B dùng bộ sinh riêng trong `research_verify.cpp`. Experiment C chạy 900 mẫu với seed gốc `20261225` từ `generate_intervals()` trong `src/generator.cpp` và ghi kết quả vào `data/erlebach_verify_main_gen.csv`.
 
 ### 3. Ứng dụng lập lịch thực tế FOSDEM 2026 (`build/app_scheduler.exe`)
 ```powershell
@@ -117,10 +117,14 @@ g++ -std=c++17 -O2 -Wall -Wextra src/app_scheduler.cpp -o build/app_scheduler.ex
 .\build\app_scheduler.exe
 ```
 
-### 4. Vẽ lại biểu đồ Gap Study & Runtime Scaling
+### 4. Vẽ lại sáu cặp biểu đồ
+
+Chạy các chương trình trên trước để tạo hoặc cập nhật CSV đầu vào.
 ```powershell
 python scripts/plot_gap_study.py
 powershell -ExecutionPolicy Bypass -File scripts/render_charts_png.ps1
+python scripts/plot_research_app.py
+powershell -ExecutionPolicy Bypass -File scripts/render_research_app_png.ps1
 ```
 
 ---
@@ -130,3 +134,9 @@ powershell -ExecutionPolicy Bypass -File scripts/render_charts_png.ps1
 - **Khoảng nửa mở `[start, finish)`:** Hai khoảng chạm đầu mút (`finish_a == start_b`) được coi là **tương thích** (không xung đột).
 - **Công thức Gap:** Luôn tính theo `optimal / greedy - 1` (không dùng `(optimal - greedy) / optimal`).
 - **Tính độc lập của `unweighted_gap`:** Trong `--gap-study`, giá trị tối ưu không trọng số được tính thực tế bằng **DP có trọng số đơn vị (`w_i = 1`)** chứ không gán cứng `0.0`.
+
+## Báo cáo và bảo vệ
+
+- [Báo cáo cuối kỳ](report/final_report.md)
+- [Bằng chứng kiểm thử tuần 4](report/week4_verification.md)
+- [Kịch bản bảo vệ và câu hỏi tập dượt](report/oral_defense.md)

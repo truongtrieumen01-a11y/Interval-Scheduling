@@ -1,4 +1,4 @@
-# scripts/prepare_fosdem_app.py
+# scripts/prepare_fosdem.py
 import csv
 import hashlib
 import urllib.request
@@ -34,17 +34,24 @@ def main():
     if day1 is None:
         raise RuntimeError("No <day> element found in schedule XML.")
 
+    total_day_events = 0
+    skipped_invalid_time = 0
+    skipped_no_speaker = 0
+
     for room_el in day1.findall("room"):
         room_name = room_el.attrib.get("name", "unknown")
         for ev in room_el.findall("event"):
+            total_day_events += 1
             ev_id = ev.attrib.get("id", "").strip()
             start_txt = (ev.findtext("start") or "").strip()
             dur_txt = (ev.findtext("duration") or "").strip()
             if not start_txt or not dur_txt:
+                skipped_invalid_time += 1
                 continue
             start_min = hhmm_to_min(start_txt)
             dur_min = hhmm_to_min(dur_txt)
             if dur_min <= 0:
+                skipped_invalid_time += 1
                 continue
             finish_min = start_min + dur_min
             title = " ".join((ev.findtext("title") or "").split())
@@ -53,6 +60,7 @@ def main():
             num_speakers = len(persons_el.findall("person")) if persons_el is not None else 0
             # Keep records with valid speaker count >= 1 (real talk/panel)
             if num_speakers <= 0:
+                skipped_no_speaker += 1
                 continue
 
             rows.append({
@@ -76,6 +84,10 @@ def main():
         writer.writeheader()
         writer.writerows(rows)
 
+    print(
+        f"Day-1 raw events={total_day_events} | skipped_invalid_time={skipped_invalid_time} "
+        f"| skipped_no_speaker={skipped_no_speaker} | kept={len(rows)}"
+    )
     print(f"Wrote {len(rows)} real overlapping Day-1 events to {OUT_CSV}")
     if len(rows) < 100:
         raise RuntimeError(f"Expected >= 100 records, got {len(rows)}")

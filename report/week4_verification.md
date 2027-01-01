@@ -45,8 +45,8 @@ So sánh CSV và truy vết theo nội dung sau khi bỏ khác biệt xuống d�
 
 | Yêu cầu | Bằng chứng hoặc phần chờ xác nhận |
 | --- | --- |
-| Phát biểu, thiết kế và phần kế thừa | [Báo cáo `1](final_report.md). Nhóm cần tự xác nhận lý do chênh lệch MSSV và nguồn mã vòng 1. |
-| Chứng minh EFT và DP, 3 phản ví dụ | [Báo cáo `2–3](final_report.md), [CSV kiểm thử](../tests/), [mã thuật toán](../src/algorithms.cpp). |
-| Độ phức tạp, gap, verifier và minimum tests | [Báo cáo `4–6](final_report.md) và kết quả chạy ở trên. |
-| Tài liệu chuẩn, bài báo, kiểm chứng trên bộ sinh và ứng dụng thật | [Báo cáo `7–8, `10](final_report.md), [mã nghiên cứu](../src/research_verify.cpp), [mã ứng dụng](../src/app_scheduler.cpp). |
-| Self-Explanation, AI và bảo vệ | [Báo cáo `9](final_report.md), [nhật ký AI](../AI_USAGE_LOG.md), [kịch bản bảo vệ](oral_defense.md). Hai thành viên cần tự rà soát phần diễn giải, đối chiếu bản khai AI và tập dượt thực tế. |
+| Phát biểu, thiết kế và phần kế thừa | [Báo cáo mục 1](final_report.md). Đã giải trình rõ MSSV `25110041`, `25110028` tự xây dựng lại từ đầu (không kế thừa mã nguồn từ `25110024`, `25110016`). |
+| Chứng minh EFT và DP, 3 phản ví dụ | [Báo cáo mục 2–3](final_report.md), [CSV kiểm thử](../tests/), [mã thuật toán](../src/algorithms.cpp). |
+| Độ phức tạp, gap, verifier và minimum tests | [Báo cáo mục 4–6](final_report.md) và kết quả chạy ở trên. |
+| Tài liệu chuẩn, bài báo, kiểm chứng trên bộ sinh và ứng dụng thật | [Báo cáo mục 7–8, 11](final_report.md), [mã nghiên cứu](../src/research_verify.cpp), [mã ứng dụng](../src/app_scheduler.cpp). Experiment C (`900` mẫu `seed = 20261225`) và 3 cặp biểu đồ đã có trên `origin/main` tại [`7fb2595`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/7fb2595). |
+| Self-Explanation, AI, số giờ và bảo vệ | [Báo cáo mục 9–10](final_report.md), [nhật ký AI](../AI_USAGE_LOG.md), [kịch bản bảo vệ](oral_defense.md). Hai thành viên điền số giờ thực tế còn thiếu (Tuần 1, 2, 4), đối chiếu tên công cụ AI với bản khai hệ thống và tập dượt vấn đáp. |

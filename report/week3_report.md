@@ -62,7 +62,7 @@ GVHD xác nhận ba phản ví dụ và ví dụ truy vết tay với trọng s�
 ## 4. Công cụ AI, số giờ và thông tin nhóm
 
 - **Công cụ AI:** Nhật ký `AI_USAGE_LOG.md` ghi `Antigravity (AI Assistant)` cho hỗ trợ tuần 3, gồm rà soát mã, thực nghiệm, biểu đồ và bản nháp. `Codex` hỗ trợ đối chiếu bản local với phản hồi của GVHD và chỉnh hồ sơ tuần 3. Nhóm cần đối chiếu tên công cụ với bản khai trên hệ thống và rà lại các nội dung đã chỉnh trước khi nộp.
-- **Số giờ thực tế:** Mến **[bổ sung]**, Khang **[bổ sung]**. Hai thành viên điền theo công việc thực tế.
+- **Số giờ thực tế:** Mến **[5]**, Khang **[4]**. Hai thành viên điền theo công việc thực tế.
 - **Thông tin nhóm và phần kế thừa vòng 1:** **[Nhóm bổ sung sau khi xác nhận chênh lệch MSSV và xác định phần mã kế thừa.]**
 
 ## 5. Kế hoạch Tuần 4 (Hoàn tất hợp nhất, Chốt báo cáo cuối kỳ & Oral Defense)

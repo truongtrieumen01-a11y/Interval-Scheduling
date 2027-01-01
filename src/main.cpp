@@ -2,17 +2,23 @@
 #include "generator.hpp"
 #include "interval.hpp"
 
-#include <cassert>
 #include <chrono>
 #include <cstdint>
 #include <iomanip>
 #include <iostream>
 #include <random>
 #include <sstream>
+#include <stdexcept>
 #include <string>
 #include <vector>
 
 namespace {
+
+void require_check(bool cond, const std::string& msg) {
+    if (!cond) {
+        throw std::runtime_error("TEST FAILED: " + msg);
+    }
+}
 
 std::string format_ids(const std::vector<int>& ids) {
     std::ostringstream oss;
@@ -33,6 +39,9 @@ void print_result(const std::string& label, const ScheduleResult& r) {
 }
 
 int run_verify(int weighted_trials, uint64_t seed) {
+    if (weighted_trials <= 0) {
+        throw std::invalid_argument("weighted_trials must be > 0");
+    }
     std::mt19937_64 rng(seed);
     std::uniform_int_distribution<int> n_dist(1, 20);
     std::uniform_int_distribution<int> regime_dist(0, 2);
@@ -162,36 +171,51 @@ int run_min_tests() {
     print_result("Hand DP O(n log n)", hand_dp);
     print_result("Hand Brute-Force", hand_bf);
     print_result("Hand Unweighted Greedy", hand_unw);
-    assert(hand_dp.total_weight == hand_bf.total_weight);
+    auto hand_dp2 = dp_weighted_n2(hand);
+    require_check(hand_dp.total_weight == hand_bf.total_weight, "hand_traceable DP O(n log n) != BF");
+    require_check(hand_dp2.total_weight == hand_bf.total_weight, "hand_traceable DP O(n^2) != BF");
 
     std::cout << "\n=== 2. EDGE CASES ===\n";
     // Edge 1: Empty input
     std::vector<Interval> empty_in;
-    assert(greedy_unweighted(empty_in).count == 0);
-    assert(dp_weighted_nlogn(empty_in).total_weight == 0);
-    assert(bruteforce_weighted(empty_in).total_weight == 0);
+    require_check(greedy_unweighted(empty_in).count == 0, "empty greedy != 0");
+    require_check(dp_weighted_nlogn(empty_in).total_weight == 0, "empty DP nlogn != 0");
+    require_check(dp_weighted_n2(empty_in).total_weight == 0, "empty DP n2 != 0");
+    require_check(bruteforce_weighted(empty_in).total_weight == 0, "empty BF != 0");
     std::cout << "  [PASS] Empty input: count=0, weight=0\n";
 
     // Edge 2: Single element
     std::vector<Interval> single_in = {{1, 5, 12, 42}};
-    assert(greedy_unweighted(single_in).count == 1);
-    assert(dp_weighted_nlogn(single_in).total_weight == 42);
-    assert(bruteforce_weighted(single_in).total_weight == 42);
+    require_check(greedy_unweighted(single_in).count == 1, "single greedy != 1");
+    require_check(dp_weighted_nlogn(single_in).total_weight == 42, "single DP nlogn != 42");
+    require_check(dp_weighted_n2(single_in).total_weight == 42, "single DP n2 != 42");
+    require_check(bruteforce_weighted(single_in).total_weight == 42, "single BF != 42");
     std::cout << "  [PASS] Single element: count=1, weight=42\n";
 
     // Edge 3: All-duplicate intervals (identical start, finish, weight)
     std::vector<Interval> dup_in;
     for (int i = 1; i <= 10; ++i) dup_in.push_back({i, 3, 9, 15});
-    assert(greedy_unweighted(dup_in).count == 1);
-    assert(dp_weighted_nlogn(dup_in).total_weight == 15);
-    assert(bruteforce_weighted(dup_in).total_weight == 15);
+    require_check(greedy_unweighted(dup_in).count == 1, "all-dup greedy != 1");
+    require_check(dp_weighted_nlogn(dup_in).total_weight == 15, "all-dup DP nlogn != 15");
+    require_check(dp_weighted_n2(dup_in).total_weight == 15, "all-dup DP n2 != 15");
+    require_check(bruteforce_weighted(dup_in).total_weight == 15, "all-dup BF != 15");
     std::cout << "  [PASS] All-duplicate (10 copies of [3,9), w=15): count=1, weight=15\n";
 
-    // Edge 4: Nested adversarial intervals
+    // Edge 4: Touching endpoints [0,5) and [5,10) are compatible
+    std::vector<Interval> touch_in = {{1, 0, 5, 7}, {2, 5, 10, 8}};
+    require_check(greedy_unweighted(touch_in).count == 2, "touching greedy != 2");
+    require_check(dp_weighted_nlogn(touch_in).total_weight == 15, "touching DP nlogn != 15");
+    require_check(dp_weighted_n2(touch_in).total_weight == 15, "touching DP n2 != 15");
+    require_check(bruteforce_weighted(touch_in).total_weight == 15, "touching BF != 15");
+    std::cout << "  [PASS] Touching endpoints ([0,5) w=7, [5,10) w=8): count=2, weight=15\n";
+
+    // Edge 5: Nested adversarial intervals
     auto nested = generate_nested_adversarial(18);
     auto nested_dp = dp_weighted_nlogn(nested);
+    auto nested_dp2 = dp_weighted_n2(nested);
     auto nested_bf = bruteforce_weighted(nested);
-    assert(nested_dp.total_weight == nested_bf.total_weight);
+    require_check(nested_dp.total_weight == nested_bf.total_weight, "nested DP nlogn != BF");
+    require_check(nested_dp2.total_weight == nested_bf.total_weight, "nested DP n2 != BF");
     std::cout << "  [PASS] Nested adversarial (n=18): DP=" << nested_dp.total_weight
               << " == BF=" << nested_bf.total_weight << "\n";
 
@@ -211,7 +235,7 @@ int run_min_tests() {
         auto r_dp_slow = dp_weighted_n2(big);
         auto e3 = std::chrono::steady_clock::now();
 
-        assert(r_dp_fast.total_weight == r_dp_slow.total_weight);
+        require_check(r_dp_fast.total_weight == r_dp_slow.total_weight, "benchmark DP mismatch");
 
         double ms_gr = std::chrono::duration<double, std::milli>(e1 - s1).count();
         double ms_fast = std::chrono::duration<double, std::milli>(e2 - s2).count();
@@ -232,7 +256,7 @@ int run_min_tests() {
         auto s3 = std::chrono::steady_clock::now();
         auto r_dp_slow = dp_weighted_n2(adv);
         auto e3 = std::chrono::steady_clock::now();
-        assert(r_dp_fast.total_weight == r_dp_slow.total_weight);
+        require_check(r_dp_fast.total_weight == r_dp_slow.total_weight, "benchmark DP mismatch");
         double ms_fast = std::chrono::duration<double, std::milli>(e2 - s2).count();
         double ms_slow = std::chrono::duration<double, std::milli>(e3 - s3).count();
         std::cout << "  [Nested Worst-Case] n=" << n

@@ -93,7 +93,7 @@ OPT(i) = max( OPT(i - 1),  w_i + OPT(p(i)) )
   - Tính bảng `dp` và traceback: `O(n)`.
   - **Tổng:** **`O(n log n)` thời gian**, **`O(n)` bộ nhớ**.
 - **Bitmask Brute-Force Verifier (`bruteforce_weighted` / `bruteforce_unweighted`):**
-  - Với `n <= 20`: dùng DP bitmask tách bit bật thấp nhất `lsb = mask & -mask`, kiểm tra tính hợp lệ mỗi mask trong `O(1)` -> **`O(2^n)` thời gian**, **`O(2^n)` bộ nhớ**.
+  - Với `n <= 20`: tiền tính bit xung đột mất `O(n^2)`, dùng DP bitmask tách bit bật thấp nhất `lsb = mask & -mask`, kiểm tra tính hợp lệ mỗi mask trong `O(1)` -> **`O(n^2 + 2^n)` thời gian**, **`O(2^n)` bộ nhớ**.
   - Với `21 <= n <= 30`: duyệt trực tiếp từng mask không cấp phát mảng `2^n` -> **`O(n * 2^n)` thời gian**, **`O(n)` bộ nhớ**.
 
 ### 4.2. Thực nghiệm Runtime Scaling (`data/complexity_scaling.csv`)

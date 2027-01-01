@@ -41,19 +41,28 @@ Interval Scheduling/
 |   |-- complexity_scaling.csv       # Số liệu runtime scaling (n = 500..20.000)
 |   |-- erlebach_verify_wis.csv      # Kết quả kiểm chứng WIS (540 instances)
 |   |-- erlebach_verify_wjisp.csv    # Kết quả kiểm chứng WJISP (600 instances)
+|   |-- erlebach_verify_main_gen.csv # Kết quả Experiment C trên generator chính (900 instances, seed 20261225)
 |   |-- raw_fosdem2026_schedule.xml  # Dữ liệu gốc lịch hội nghị FOSDEM 2026
 |   |-- app_fosdem2026.csv           # Dữ liệu FOSDEM 2026 đã làm sạch (553 phiên)
+|   |-- app_fosdem_selected_summary.txt # Traceback lịch chọn của các thuật toán trên FOSDEM 2026
 |   +-- app_results.csv              # Kết quả đối chiếu Greedy vs GREEDY_0.5 vs DP trên FOSDEM 2026
 |-- scripts/
 |   |-- verify_all.ps1               # Biên dịch và chạy toàn bộ bộ test hồi quy lõi
-|   |-- plot_gap_study.py            # Xuất biểu đồ SVG (thuần Python stdlib)
-|   |-- render_charts_png.ps1        # Xuất biểu đồ PNG chất lượng cao (.NET System.Drawing)
+|   |-- plot_gap_study.py            # Xuất biểu đồ SVG Gap Study & Scaling (thuần Python stdlib)
+|   |-- render_charts_png.ps1        # Xuất biểu đồ PNG Gap Study & Scaling (.NET System.Drawing)
+|   |-- plot_research_app.py         # Xuất biểu đồ SVG Research & FOSDEM (thuần Python stdlib)
+|   |-- render_research_app_png.ps1  # Xuất biểu đồ PNG Research & FOSDEM (.NET System.Drawing)
 |   +-- prepare_fosdem.py            # Làm sạch raw_fosdem2026_schedule.xml -> app_fosdem2026.csv
 +-- report/
+    |-- final_report.md              # Báo cáo cuối kỳ tổng hợp (bản chính thức)
     |-- week1_report.md              # Báo cáo tiến độ Tuần 1
     |-- week2_report.md              # Báo cáo tiến độ Tuần 2 & Kế hoạch Tuần 3
-    |-- week3_men_final_draft.md     # Bản nháp báo cáo cuối kỳ (phần của Mến: Proof, Complexity, Gap Study, Self-Explanation)
-    +-- figures/                     # Biểu đồ Gap Study & Runtime Scaling (SVG & PNG)
+    |-- week3_report.md              # Báo cáo tiến độ Tuần 3 & Kế hoạch Tuần 4
+    |-- week3_men_final_draft.md     # Bản nháp phần Mến (Proof, Complexity, Gap Study, Self-Explanation)
+    |-- week3_khang_final_draft.md   # Bản nháp phần Khang (Research, FOSDEM 2026, Self-Explanation)
+    |-- week4_verification.md        # Bằng chứng kiểm thử tái lập Tuần 4
+    |-- oral_defense.md              # Kịch bản demo và câu hỏi bảo vệ vấn đáp
+    +-- figures/                     # 6 cặp biểu đồ SVG & PNG (Gap Study, Scaling, Research, FOSDEM)
 ```
 
 ---

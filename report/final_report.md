@@ -10,7 +10,7 @@ Mỗi hoạt động chiếm một tài nguyên trong khoảng nửa mở `[sᵢ
 
 Đề bài mô tả điểm xuất phát của vòng 1 gồm EFT và bộ kiểm chứng vét cạn bitmask cho `n ≤ 30`. Mốc sớm trong lịch sử repo là [bộ mã nền ở tuần 1](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/f4b0b7adf26dc57ec9ff56fb967cbb1dee4e400a). Phần cuối kỳ bổ sung chứng minh hoán đổi, DP có trọng số và truy vết, kiểm chứng trọng số, phân tích gap, thí nghiệm bài báo và ứng dụng thực tế.
 
-Đề ghi MSSV vòng 1 `25110024`, `25110016`. Báo cáo tiến độ và phản hồi của GVHD ghi Mến `25110041` và Khang `25110028` cho nhóm đang thực hiện. **Nhóm bổ sung sau xác nhận** lý do chênh lệch và quan hệ giữa bộ mã vòng 1 trong đề với mốc mã nền của repo. [Báo cáo tuần 3](week3_report.md#4-công-cụ-ai-số-giờ-và-thông-tin-nhóm)
+Đề bài ghi MSSV vòng 1 là `25110024`, `25110016`. Nhóm thực hiện thực tế hiện tại gồm **Mến (`25110041`)** và **Khang (`25110028`)**. Toàn bộ mã nguồn (`src/`), bộ kiểm chứng vét cạn (`n <= 30` và `n <= 20`), bộ sinh dữ liệu, Gap Study, kiểm chứng bài báo và ứng dụng `FOSDEM 2026` trong repo này đều do **Mến (`25110041`) và Khang (`25110028`) tự thiết kế và cài đặt lại từ đầu**, **không sử dụng hay sao chép mã nguồn từ hai MSSV `25110024`, `25110016`**. Mốc nền vòng 1 trong lịch sử repo là commit [`f4b0b7a`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/f4b0b7adf26dc57ec9ff56fb967cbb1dee4e400a) (`2026-12-11`). *(Nhóm kính nhờ GVHD xác nhận cập nhật lại MSSV trên danh sách đề tài; nếu có lý do hành chính bổ sung như đổi nhóm/đề tài, nhóm ghi nhận: `[điền lý do hành chính nếu cần]`.)*
 
 | Thành phần | Vai trò |
 | --- | --- |
@@ -23,7 +23,7 @@ Mỗi hoạt động chiếm một tài nguyên trong khoảng nửa mở `[sᵢ
 
 Gọi `g` là khoảng kết thúc sớm nhất trong tập khác rỗng. Xét một lịch tối ưu `O` và gọi `o` là khoảng đầu tiên của lịch đó. Nếu `o = g` thì `O` đã chứa lựa chọn của EFT. Trong trường hợp còn lại, thay `o` bằng `g`. Mọi khoảng `x` sau `o` đều có `sₓ ≥ fₒ ≥ f_g`. Vì vậy `g` tương thích với mọi khoảng được giữ, và lịch mới vẫn có đúng `|O|` hoạt động. Nếu có nhiều khoảng đồng hạng về giờ kết thúc, bất kỳ khoảng nào kết thúc sớm nhất cũng thỏa cùng bất đẳng thức.
 
-Sau khi chọn `g`, phần còn lại chỉ xét những khoảng có `sᵢ ≥ f_g`. Phần sau `g` trong lịch tối ưu vừa dựng phải tối ưu trên tập đó. Nếu tìm được lịch con lớn hơn, ghép nó với `g` sẽ tăng kích thước lịch tối ưu ban đầu. Tập rỗng có nghiệm rỗng. Quy nạp theo số khoảng cho thấy mỗi lần chọn EFT giữ lại khả năng đạt tối ưu, nên toàn bộ lịch EFT đạt số hoạt động cực đại. [CLRS, ấn bản 3, `16.1](https://mitpress.mit.edu/9780262533058/introduction-to-algorithms/)
+Sau khi chọn `g`, phần còn lại chỉ xét những khoảng có `sᵢ ≥ f_g`. Phần sau `g` trong lịch tối ưu vừa dựng phải tối ưu trên tập đó. Nếu tìm được lịch con lớn hơn, ghép nó với `g` sẽ tăng kích thước lịch tối ưu ban đầu. Tập rỗng có nghiệm rỗng. Quy nạp theo số khoảng cho thấy mỗi lần chọn EFT giữ lại khả năng đạt tối ưu, nên toàn bộ lịch EFT đạt số hoạt động cực đại. [CLRS, ấn bản 3, mục 16.1](https://mitpress.mit.edu/9780262533058/introduction-to-algorithms/)
 
 ## 3. Weighted DP và ba phản ví dụ
 
@@ -144,8 +144,32 @@ Các nội dung sau được tổng hợp từ hai bản nháp tuần 3. Mỗi t
 | Nghiên cứu | Đối chiếu chứng minh EFT trong CLRS với kiểm chứng cận của bài báo và phân biệt định lý với kết quả lấy mẫu. | Nêu khác biệt WIS/WJISP, tập xung đột của `GREEDY_0.5` và vì sao chạy Experiment C trên generator chính. |
 | Ứng dụng | Giải thích vì sao lịch đạt tối đa số phiên có thể kém về tổng thời lượng. | Tìm ID 7886 trong truy vết và giải thích mô hình một người, giả định chuyển phòng và cách tính lượt diễn giả. |
 
-## 10. Tài liệu và hồ sơ đi kèm
+## 10. Công cụ AI, Số giờ thực tế & Giải trình tiến độ Git
 
-- Cormen, Leiserson, Rivest và Stein. *Introduction to Algorithms*, ấn bản 3, MIT Press, 2009, `16.1. [Nhà xuất bản](https://mitpress.mit.edu/9780262533058/introduction-to-algorithms/)
+### 10.1. Công cụ AI đã sử dụng (đồng bộ với `AI_USAGE_LOG.md`)
+- **Antigravity (AI Assistant):** Hỗ trợ lập kế hoạch, rà soát khung cài đặt C++17 (Greedy, Weighted DP, Bitmask Verifier, Generator 3 regimes, `research_verify.cpp`, `prepare_fosdem.py`, `app_scheduler.cpp`), script vẽ biểu đồ SVG/PNG, dàn ý chứng minh Exchange Argument và dự thảo các báo cáo Tuần 1–4.
+- **Codex:** Hỗ trợ đối chiếu bản local với phản hồi GVHD tuần 3, ghép báo cáo cuối kỳ, kiểm chứng lại số liệu và soạn kịch bản bảo vệ.
+- **Kiểm chứng của sinh viên & Lưu ý khai báo:** Cả hai thành viên tự biên dịch bằng `g++ -std=c++17 -O2 -Wall -Wextra`, chạy lại toàn bộ kiểm thử, tự tính tay ví dụ `hand_traceable.csv` và 3 phản ví dụ, đối chiếu trực quan 6 cặp biểu đồ và tự diễn giải trong mục 9. *(Lưu ý: hai thành viên kiểm tra lại tên công cụ trong mục này và trong [AI_USAGE_LOG.md](../AI_USAGE_LOG.md) để **thống nhất hoàn toàn** với bản khai bên hệ thống nộp bài.)* Chi tiết từng ngày (bao gồm dòng Tuần 2 của Khang được giữ nguyên) xem tại [AI_USAGE_LOG.md](../AI_USAGE_LOG.md).
+
+### 10.2. Số giờ thực hiện (`04/12/2026 – 01/01/2027`)
+
+| Tuần | Thời gian | Mến (`25110041`) | Khang (`25110028`) | Nội dung chính |
+| :--- | :--- | :---: | :---: | :--- |
+| Tuần 1 | `04/12 – 11/12` | `~6 giờ` *(ước tính)* | `~6 giờ` *(ước tính)* | Thiết kế & cài đặt baseline `f4b0b7a`, 3 phản ví dụ, proof, verifier, tìm bài báo |
+| Tuần 2 | `12/12 – 19/12` | `~7 giờ` *(ước tính)* | `~7 giờ` *(ước tính)* | Gap Study `3.000` mẫu, scaling, biểu đồ, `GREEDY_alpha`, `FOSDEM 2026`, PR #1 & #2 |
+| Tuần 3 | `20/12 – 26/12` | **5 giờ** *(đã ghi nhận)* | **4 giờ** *(đã ghi nhận)* | Kiểm thử hồi quy, Experiment C `900` mẫu, 3 cặp biểu đồ, khôi phục tài liệu, PR #3 |
+| Tuần 4 | `27/12 – 01/01` | `~4 giờ` *(ước tính)* | `~4 giờ` *(ước tính)* | Xử lý phản hồi GVHD, chạy kiểm thử cuối kỳ, hoàn thiện báo cáo & chuẩn bị vấn đáp |
+| **Tổng** | **`04/12 – 01/01`** | **`~22 giờ`** | **`~21 giờ`** | **Tổng cả nhóm: `~43 giờ`** |
+
+*(Ghi chú trung thực: Tuần 3 giữ nguyên số giờ đã báo cáo trong [báo cáo tuần 3](week3_report.md). Các tuần 1, 2, 4 là mức **ước tính** theo khối lượng công việc thực tế của từng tuần — hai thành viên rà lại và điều chỉnh cho đúng thực tế của mình trước khi nộp.)*
+
+### 10.3. Giải trình tiến độ commit & Trạng thái hợp nhất GitHub
+- **Giải trình góp ý dồn commit (Tuần 3):** Hai mốc [`ef3b87b`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/ef3b87bf25f0a2379d4056fb967cbb1dee4e400a) (`25/12 20:05`) và PR #3 [`d43ef59`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/d43ef59d34e222a5392217fa05d6be061ae56ee5) (`25/12 20:11`) dồn vào cùng một buổi tối vì Mến hoàn thiện và chạy kiểm thử hồi quy cục bộ xong mới đẩy chung một lần (và chuyển từ nhánh tạm `feat/w3-report-docs` về `feat/gap-study`). Nhóm nghiêm túc ghi nhận góp ý chưa đạt yêu cầu rải đều trong tuần của GVHD, giữ nguyên lịch sử Git trung thực (không sửa lùi ngày commit) và rút kinh nghiệm chia nhỏ, đẩy đều hơn.
+- **Trạng thái hợp nhất trên `origin/main`:** Khang đã đưa toàn bộ kết quả Tuần 3 (Experiment C `900` mẫu `seed = 20261225`, 3 cặp biểu đồ, bản nháp) lên `feat/research-and-app` và hợp nhất vào `main` qua PR #5 [`7fb2595`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/7fb2595) (`2027-01-01 18:12:17 +0700`).
+
+## 11. Tài liệu và hồ sơ đi kèm
+
+- Cormen, Leiserson, Rivest và Stein. *Introduction to Algorithms*, ấn bản 3, MIT Press, 2009, mục 16.1. [Nhà xuất bản](https://mitpress.mit.edu/9780262533058/introduction-to-algorithms/)
+- Knuth, D. E. *The Art of Computer Programming* (tham chiếu lập luận hoán đổi / scheduling nêu trong đề bài).
 - Erlebach và Spieksma. *Interval selection: Applications, algorithms, and lower bounds*. *Journal of Algorithms*, 46(1), 27–53, 2003. [DOI](https://doi.org/10.1016/S0196-6774(02)00291-2)
 - [Hướng dẫn build/run](../README.md) · [Nhật ký AI](../AI_USAGE_LOG.md) · [Bằng chứng tuần 4](week4_verification.md) · [Chuẩn bị bảo vệ](oral_defense.md)

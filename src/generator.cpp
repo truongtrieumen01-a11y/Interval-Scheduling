@@ -29,6 +29,15 @@ Regime parse_regime(const std::string& s) {
 
 std::vector<Interval> generate_intervals(int n, Regime regime, uint64_t seed,
                                          long long horizon, long long max_weight) {
+    if (n < 0) {
+        throw std::invalid_argument("n must be >= 0");
+    }
+    if (horizon < 1) {
+        throw std::invalid_argument("horizon must be >= 1");
+    }
+    if (max_weight < 1) {
+        throw std::invalid_argument("max_weight must be >= 1");
+    }
     std::mt19937_64 rng(seed);
     std::vector<Interval> out;
     out.reserve(n);
@@ -116,6 +125,11 @@ void write_gap_csv_sample(const std::string& output_path, uint64_t base_seed) {
                 auto items = generate_intervals(n, r, trial_seed);
 
                 auto res_unw_greedy = greedy_unweighted(items);
+                // Compute exact unweighted optimum via unit-weight DP (never hardcode 0.0)
+                std::vector<Interval> unit_items = items;
+                for (auto& iv : unit_items) iv.weight = 1;
+                auto res_unw_dp = dp_weighted_nlogn(unit_items);
+
                 auto res_dp = dp_weighted_nlogn(items);
                 auto res_eft = greedy_weighted_eft(items);
                 auto res_maxw = greedy_weighted_max_weight(items);
@@ -130,9 +144,9 @@ void write_gap_csv_sample(const std::string& output_path, uint64_t base_seed) {
                     << n << ","
                     << t << ","
                     << trial_seed << ","
+                    << res_unw_dp.total_weight << ","
                     << res_unw_greedy.count << ","
-                    << res_unw_greedy.count << ","
-                    << 0.0 << ","
+                    << calc_gap(res_unw_dp.total_weight, res_unw_greedy.count) << ","
                     << res_dp.total_weight << ","
                     << res_eft.total_weight << ","
                     << calc_gap(res_dp.total_weight, res_eft.total_weight) << ","

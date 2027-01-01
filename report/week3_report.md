@@ -58,7 +58,7 @@ GVHD xác nhận ba phản ví dụ và ví dụ truy vết tay với trọng s�
 
 - **Công cụ AI:** Nhật ký `AI_USAGE_LOG.md` ghi `Antigravity (AI Assistant)` cho hỗ trợ tuần 3, gồm rà soát mã, thực nghiệm, biểu đồ và bản nháp. `Codex` hỗ trợ đối chiếu bản local với phản hồi của GVHD và chỉnh hồ sơ tuần 3. Nhóm cần đối chiếu tên công cụ với bản khai trên hệ thống và rà lại các nội dung đã chỉnh trước khi nộp.
 - **Số giờ thực tế:** Mến **5 giờ**, Khang **4 giờ**.
-- **Thông tin nhóm và phần kế thừa vòng 1:** **[Nhóm bổ sung sau khi xác nhận chênh lệch MSSV và xác định phần mã kế thừa.]**
+- **Thông tin nhóm và phần kế thừa vòng 1:** Nhóm thực hiện thực tế gồm **Mến (`25110041`)** và **Khang (`25110028`)**. Toàn bộ mã nguồn và tài liệu trong repo do hai thành viên tự thiết kế và xây dựng từ đầu (không kế thừa hay sao chép mã nguồn từ hai MSSV `25110024`, `25110016` ghi trong đề). Mốc nền đầu tiên trong repo là commit [`f4b0b7a`](https://github.com/truongtrieumen01-a11y/Interval-Scheduling/commit/f4b0b7adf26dc57ec9ff56fb967cbb1dee4e400a). *(Kính nhờ GVHD xác nhận cập nhật lại MSSV nhóm trên hệ thống.)*
 
 ## 5. Kế hoạch Tuần 4 (Hoàn tất hợp nhất, Chốt báo cáo cuối kỳ & Oral Defense)
 

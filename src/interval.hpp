@@ -44,6 +44,7 @@ inline std::vector<Interval> load_intervals_csv(const std::string& filepath) {
     int line_no = 0;
     while (std::getline(in, line)) {
         ++line_no;
+        if (!line.empty() && line.back() == '\r') line.pop_back();
         if (line.empty()) continue;
         // Skip header row if non-numeric
         if (line_no == 1 && (line.find("id") != std::string::npos || line.find("start") != std::string::npos)) {
@@ -63,8 +64,8 @@ inline std::vector<Interval> load_intervals_csv(const std::string& filepath) {
         } else {
             iv.weight = 1;
         }
-        if (iv.finish < iv.start) {
-            throw std::runtime_error("Invalid interval (finish < start) at line " + std::to_string(line_no));
+        if (iv.finish <= iv.start) {
+            throw std::runtime_error("Invalid interval (finish <= start) at line " + std::to_string(line_no));
         }
         items.push_back(iv);
     }
